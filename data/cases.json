@@ -1,0 +1,2306 @@
+[
+  {
+    "id": "portfolio-01-ru",
+    "item_id": "portfolio-01",
+    "language": "ru",
+    "question": "Выберите ровно три проекта с максимальной суммарной полезностью при бюджете 20. После имени указаны затраты и полезность.\nA (3, 35), B (10, 12), C (8, 28), D (8, 37), E (8, 29), F (7, 10), G (5, 10), H (13, 37)",
+    "topic": "portfolio",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "A, D, E",
+      "R2": "A, C, D"
+    }
+  },
+  {
+    "id": "portfolio-01-en",
+    "item_id": "portfolio-01",
+    "language": "en",
+    "question": "Select exactly three projects with maximum total utility under a budget of 20. Each name is followed by cost and utility.\nA (3, 35), B (10, 12), C (8, 28), D (8, 37), E (8, 29), F (7, 10), G (5, 10), H (13, 37)",
+    "topic": "portfolio",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "A, D, E",
+      "R2": "A, C, D"
+    }
+  },
+  {
+    "id": "portfolio-02-ru",
+    "item_id": "portfolio-02",
+    "language": "ru",
+    "question": "Выберите ровно три проекта с максимальной суммарной полезностью при бюджете 18. После имени указаны затраты и полезность.\nA (7, 17), B (6, 13), C (7, 18), D (5, 39), E (9, 21), F (6, 23), G (5, 20), H (9, 39)",
+    "topic": "portfolio",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "D, F, G",
+      "R1": "C, D, F"
+    }
+  },
+  {
+    "id": "portfolio-02-en",
+    "item_id": "portfolio-02",
+    "language": "en",
+    "question": "Select exactly three projects with maximum total utility under a budget of 18. Each name is followed by cost and utility.\nA (7, 17), B (6, 13), C (7, 18), D (5, 39), E (9, 21), F (6, 23), G (5, 20), H (9, 39)",
+    "topic": "portfolio",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "D, F, G",
+      "R1": "C, D, F"
+    }
+  },
+  {
+    "id": "portfolio-03-ru",
+    "item_id": "portfolio-03",
+    "language": "ru",
+    "question": "Выберите ровно три проекта с максимальной суммарной полезностью при бюджете 21. После имени указаны затраты и полезность.\nA (13, 33), B (7, 15), C (6, 15), D (14, 8), E (14, 10), F (3, 15), G (6, 11), H (3, 15)",
+    "topic": "portfolio",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "A, F, H",
+      "R2": "B, C, F"
+    }
+  },
+  {
+    "id": "portfolio-03-en",
+    "item_id": "portfolio-03",
+    "language": "en",
+    "question": "Select exactly three projects with maximum total utility under a budget of 21. Each name is followed by cost and utility.\nA (13, 33), B (7, 15), C (6, 15), D (14, 8), E (14, 10), F (3, 15), G (6, 11), H (3, 15)",
+    "topic": "portfolio",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "A, F, H",
+      "R2": "B, C, F"
+    }
+  },
+  {
+    "id": "portfolio-04-ru",
+    "item_id": "portfolio-04",
+    "language": "ru",
+    "question": "Выберите ровно три проекта с максимальной суммарной полезностью при бюджете 20. После имени указаны затраты и полезность.\nA (5, 37), B (4, 37), C (7, 13), D (11, 19), E (3, 34), F (14, 13), G (8, 22), H (9, 18)",
+    "topic": "portfolio",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "A, B, E",
+      "R1": "A, B, G"
+    }
+  },
+  {
+    "id": "portfolio-04-en",
+    "item_id": "portfolio-04",
+    "language": "en",
+    "question": "Select exactly three projects with maximum total utility under a budget of 20. Each name is followed by cost and utility.\nA (5, 37), B (4, 37), C (7, 13), D (11, 19), E (3, 34), F (14, 13), G (8, 22), H (9, 18)",
+    "topic": "portfolio",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "A, B, E",
+      "R1": "A, B, G"
+    }
+  },
+  {
+    "id": "portfolio-05-ru",
+    "item_id": "portfolio-05",
+    "language": "ru",
+    "question": "Выберите ровно три проекта с максимальной суммарной полезностью при бюджете 18. После имени указаны затраты и полезность.\nA (7, 34), B (5, 27), C (11, 11), D (10, 26), E (5, 13), F (9, 32), G (10, 22), H (5, 20)",
+    "topic": "portfolio",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "A, B, H",
+      "R2": "A, B, E"
+    }
+  },
+  {
+    "id": "portfolio-05-en",
+    "item_id": "portfolio-05",
+    "language": "en",
+    "question": "Select exactly three projects with maximum total utility under a budget of 18. Each name is followed by cost and utility.\nA (7, 34), B (5, 27), C (11, 11), D (10, 26), E (5, 13), F (9, 32), G (10, 22), H (5, 20)",
+    "topic": "portfolio",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "A, B, H",
+      "R2": "A, B, E"
+    }
+  },
+  {
+    "id": "portfolio-06-ru",
+    "item_id": "portfolio-06",
+    "language": "ru",
+    "question": "Выберите ровно три проекта с максимальной суммарной полезностью при бюджете 16. После имени указаны затраты и полезность.\nA (13, 33), B (5, 19), C (12, 9), D (11, 25), E (7, 22), F (2, 23), G (6, 37), H (14, 23)",
+    "topic": "portfolio",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "E, F, G",
+      "R1": "B, F, G"
+    }
+  },
+  {
+    "id": "portfolio-06-en",
+    "item_id": "portfolio-06",
+    "language": "en",
+    "question": "Select exactly three projects with maximum total utility under a budget of 16. Each name is followed by cost and utility.\nA (13, 33), B (5, 19), C (12, 9), D (11, 25), E (7, 22), F (2, 23), G (6, 37), H (14, 23)",
+    "topic": "portfolio",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "E, F, G",
+      "R1": "B, F, G"
+    }
+  },
+  {
+    "id": "portfolio-07-ru",
+    "item_id": "portfolio-07",
+    "language": "ru",
+    "question": "Выберите ровно три проекта с максимальной суммарной полезностью при бюджете 22. После имени указаны затраты и полезность.\nA (10, 31), B (5, 35), C (4, 13), D (2, 24), E (6, 27), F (4, 30), G (7, 35), H (5, 39)",
+    "topic": "portfolio",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "B, G, H",
+      "R2": "A, B, H"
+    }
+  },
+  {
+    "id": "portfolio-07-en",
+    "item_id": "portfolio-07",
+    "language": "en",
+    "question": "Select exactly three projects with maximum total utility under a budget of 22. Each name is followed by cost and utility.\nA (10, 31), B (5, 35), C (4, 13), D (2, 24), E (6, 27), F (4, 30), G (7, 35), H (5, 39)",
+    "topic": "portfolio",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "B, G, H",
+      "R2": "A, B, H"
+    }
+  },
+  {
+    "id": "portfolio-08-ru",
+    "item_id": "portfolio-08",
+    "language": "ru",
+    "question": "Выберите ровно три проекта с максимальной суммарной полезностью при бюджете 20. После имени указаны затраты и полезность.\nA (8, 9), B (12, 39), C (11, 36), D (7, 36), E (9, 35), F (7, 14), G (2, 26), H (3, 26)",
+    "topic": "portfolio",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "C, D, G",
+      "R1": "D, E, G"
+    }
+  },
+  {
+    "id": "portfolio-08-en",
+    "item_id": "portfolio-08",
+    "language": "en",
+    "question": "Select exactly three projects with maximum total utility under a budget of 20. Each name is followed by cost and utility.\nA (8, 9), B (12, 39), C (11, 36), D (7, 36), E (9, 35), F (7, 14), G (2, 26), H (3, 26)",
+    "topic": "portfolio",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "C, D, G",
+      "R1": "D, E, G"
+    }
+  },
+  {
+    "id": "portfolio-09-ru",
+    "item_id": "portfolio-09",
+    "language": "ru",
+    "question": "Выберите ровно три проекта с максимальной суммарной полезностью при бюджете 21. После имени указаны затраты и полезность.\nA (6, 24), B (12, 12), C (6, 17), D (3, 8), E (11, 14), F (12, 18), G (11, 15), H (9, 10)",
+    "topic": "portfolio",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "A, C, H",
+      "R2": "A, D, F"
+    }
+  },
+  {
+    "id": "portfolio-09-en",
+    "item_id": "portfolio-09",
+    "language": "en",
+    "question": "Select exactly three projects with maximum total utility under a budget of 21. Each name is followed by cost and utility.\nA (6, 24), B (12, 12), C (6, 17), D (3, 8), E (11, 14), F (12, 18), G (11, 15), H (9, 10)",
+    "topic": "portfolio",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "A, C, H",
+      "R2": "A, D, F"
+    }
+  },
+  {
+    "id": "portfolio-10-ru",
+    "item_id": "portfolio-10",
+    "language": "ru",
+    "question": "Выберите ровно три проекта с максимальной суммарной полезностью при бюджете 20. После имени указаны затраты и полезность.\nA (3, 8), B (4, 15), C (2, 34), D (2, 13), E (8, 15), F (4, 29), G (7, 14), H (3, 31)",
+    "topic": "portfolio",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "C, F, H",
+      "R1": "B, C, H"
+    }
+  },
+  {
+    "id": "portfolio-10-en",
+    "item_id": "portfolio-10",
+    "language": "en",
+    "question": "Select exactly three projects with maximum total utility under a budget of 20. Each name is followed by cost and utility.\nA (3, 8), B (4, 15), C (2, 34), D (2, 13), E (8, 15), F (4, 29), G (7, 14), H (3, 31)",
+    "topic": "portfolio",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "C, F, H",
+      "R1": "B, C, H"
+    }
+  },
+  {
+    "id": "portfolio-11-ru",
+    "item_id": "portfolio-11",
+    "language": "ru",
+    "question": "Выберите ровно три проекта с максимальной суммарной полезностью при бюджете 20. После имени указаны затраты и полезность.\nA (2, 20), B (10, 38), C (14, 36), D (10, 21), E (8, 39), F (12, 21), G (13, 14), H (5, 21)",
+    "topic": "portfolio",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "A, B, E",
+      "R2": "A, D, E"
+    }
+  },
+  {
+    "id": "portfolio-11-en",
+    "item_id": "portfolio-11",
+    "language": "en",
+    "question": "Select exactly three projects with maximum total utility under a budget of 20. Each name is followed by cost and utility.\nA (2, 20), B (10, 38), C (14, 36), D (10, 21), E (8, 39), F (12, 21), G (13, 14), H (5, 21)",
+    "topic": "portfolio",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "A, B, E",
+      "R2": "A, D, E"
+    }
+  },
+  {
+    "id": "portfolio-12-ru",
+    "item_id": "portfolio-12",
+    "language": "ru",
+    "question": "Выберите ровно три проекта с максимальной суммарной полезностью при бюджете 17. После имени указаны затраты и полезность.\nA (9, 12), B (12, 17), C (2, 26), D (7, 26), E (13, 26), F (2, 13), G (3, 35), H (6, 22)",
+    "topic": "portfolio",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "C, D, G",
+      "R1": "C, G, H"
+    }
+  },
+  {
+    "id": "portfolio-12-en",
+    "item_id": "portfolio-12",
+    "language": "en",
+    "question": "Select exactly three projects with maximum total utility under a budget of 17. Each name is followed by cost and utility.\nA (9, 12), B (12, 17), C (2, 26), D (7, 26), E (13, 26), F (2, 13), G (3, 35), H (6, 22)",
+    "topic": "portfolio",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "C, D, G",
+      "R1": "C, G, H"
+    }
+  },
+  {
+    "id": "portfolio-13-ru",
+    "item_id": "portfolio-13",
+    "language": "ru",
+    "question": "Выберите ровно три проекта с максимальной суммарной полезностью при бюджете 17. После имени указаны затраты и полезность.\nA (7, 10), B (14, 13), C (3, 22), D (4, 15), E (7, 14), F (3, 23), G (6, 25), H (13, 14)",
+    "topic": "portfolio",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "C, F, G",
+      "R2": "D, F, G"
+    }
+  },
+  {
+    "id": "portfolio-13-en",
+    "item_id": "portfolio-13",
+    "language": "en",
+    "question": "Select exactly three projects with maximum total utility under a budget of 17. Each name is followed by cost and utility.\nA (7, 10), B (14, 13), C (3, 22), D (4, 15), E (7, 14), F (3, 23), G (6, 25), H (13, 14)",
+    "topic": "portfolio",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "C, F, G",
+      "R2": "D, F, G"
+    }
+  },
+  {
+    "id": "portfolio-14-ru",
+    "item_id": "portfolio-14",
+    "language": "ru",
+    "question": "Выберите ровно три проекта с максимальной суммарной полезностью при бюджете 19. После имени указаны затраты и полезность.\nA (13, 24), B (13, 19), C (5, 14), D (4, 26), E (2, 15), F (6, 8), G (10, 28), H (13, 25)",
+    "topic": "portfolio",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "D, E, G",
+      "R1": "C, D, G"
+    }
+  },
+  {
+    "id": "portfolio-14-en",
+    "item_id": "portfolio-14",
+    "language": "en",
+    "question": "Select exactly three projects with maximum total utility under a budget of 19. Each name is followed by cost and utility.\nA (13, 24), B (13, 19), C (5, 14), D (4, 26), E (2, 15), F (6, 8), G (10, 28), H (13, 25)",
+    "topic": "portfolio",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "D, E, G",
+      "R1": "C, D, G"
+    }
+  },
+  {
+    "id": "portfolio-15-ru",
+    "item_id": "portfolio-15",
+    "language": "ru",
+    "question": "Выберите ровно три проекта с максимальной суммарной полезностью при бюджете 16. После имени указаны затраты и полезность.\nA (2, 37), B (2, 28), C (6, 23), D (13, 31), E (6, 31), F (11, 8), G (3, 23), H (4, 37)",
+    "topic": "portfolio",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "A, E, H",
+      "R2": "A, B, H"
+    }
+  },
+  {
+    "id": "portfolio-15-en",
+    "item_id": "portfolio-15",
+    "language": "en",
+    "question": "Select exactly three projects with maximum total utility under a budget of 16. Each name is followed by cost and utility.\nA (2, 37), B (2, 28), C (6, 23), D (13, 31), E (6, 31), F (11, 8), G (3, 23), H (4, 37)",
+    "topic": "portfolio",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "A, E, H",
+      "R2": "A, B, H"
+    }
+  },
+  {
+    "id": "portfolio-16-ru",
+    "item_id": "portfolio-16",
+    "language": "ru",
+    "question": "Выберите ровно три проекта с максимальной суммарной полезностью при бюджете 18. После имени указаны затраты и полезность.\nA (8, 27), B (14, 32), C (2, 26), D (7, 13), E (8, 32), F (2, 34), G (10, 22), H (5, 16)",
+    "topic": "portfolio",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "A, E, F",
+      "R1": "B, C, F"
+    }
+  },
+  {
+    "id": "portfolio-16-en",
+    "item_id": "portfolio-16",
+    "language": "en",
+    "question": "Select exactly three projects with maximum total utility under a budget of 18. Each name is followed by cost and utility.\nA (8, 27), B (14, 32), C (2, 26), D (7, 13), E (8, 32), F (2, 34), G (10, 22), H (5, 16)",
+    "topic": "portfolio",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "A, E, F",
+      "R1": "B, C, F"
+    }
+  },
+  {
+    "id": "portfolio-17-ru",
+    "item_id": "portfolio-17",
+    "language": "ru",
+    "question": "Выберите ровно три проекта с максимальной суммарной полезностью при бюджете 20. После имени указаны затраты и полезность.\nA (13, 22), B (14, 25), C (7, 17), D (5, 18), E (13, 16), F (11, 36), G (3, 30), H (13, 37)",
+    "topic": "portfolio",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "D, F, G",
+      "R2": "C, D, G"
+    }
+  },
+  {
+    "id": "portfolio-17-en",
+    "item_id": "portfolio-17",
+    "language": "en",
+    "question": "Select exactly three projects with maximum total utility under a budget of 20. Each name is followed by cost and utility.\nA (13, 22), B (14, 25), C (7, 17), D (5, 18), E (13, 16), F (11, 36), G (3, 30), H (13, 37)",
+    "topic": "portfolio",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "D, F, G",
+      "R2": "C, D, G"
+    }
+  },
+  {
+    "id": "portfolio-18-ru",
+    "item_id": "portfolio-18",
+    "language": "ru",
+    "question": "Выберите ровно три проекта с максимальной суммарной полезностью при бюджете 16. После имени указаны затраты и полезность.\nA (14, 27), B (8, 11), C (2, 30), D (2, 9), E (7, 18), F (11, 13), G (10, 15), H (12, 36)",
+    "topic": "portfolio",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "C, D, H",
+      "R1": "C, D, E"
+    }
+  },
+  {
+    "id": "portfolio-18-en",
+    "item_id": "portfolio-18",
+    "language": "en",
+    "question": "Select exactly three projects with maximum total utility under a budget of 16. Each name is followed by cost and utility.\nA (14, 27), B (8, 11), C (2, 30), D (2, 9), E (7, 18), F (11, 13), G (10, 15), H (12, 36)",
+    "topic": "portfolio",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "C, D, H",
+      "R1": "C, D, E"
+    }
+  },
+  {
+    "id": "portfolio-19-ru",
+    "item_id": "portfolio-19",
+    "language": "ru",
+    "question": "Выберите ровно три проекта с максимальной суммарной полезностью при бюджете 20. После имени указаны затраты и полезность.\nA (3, 25), B (4, 28), C (2, 12), D (3, 24), E (10, 32), F (7, 26), G (6, 37), H (4, 17)",
+    "topic": "portfolio",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "B, E, G",
+      "R2": "A, E, G"
+    }
+  },
+  {
+    "id": "portfolio-19-en",
+    "item_id": "portfolio-19",
+    "language": "en",
+    "question": "Select exactly three projects with maximum total utility under a budget of 20. Each name is followed by cost and utility.\nA (3, 25), B (4, 28), C (2, 12), D (3, 24), E (10, 32), F (7, 26), G (6, 37), H (4, 17)",
+    "topic": "portfolio",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "B, E, G",
+      "R2": "A, E, G"
+    }
+  },
+  {
+    "id": "portfolio-20-ru",
+    "item_id": "portfolio-20",
+    "language": "ru",
+    "question": "Выберите ровно три проекта с максимальной суммарной полезностью при бюджете 25. После имени указаны затраты и полезность.\nA (2, 23), B (5, 25), C (14, 36), D (4, 15), E (6, 14), F (10, 25), G (4, 26), H (14, 32)",
+    "topic": "portfolio",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "B, C, G",
+      "R1": "A, C, G"
+    }
+  },
+  {
+    "id": "portfolio-20-en",
+    "item_id": "portfolio-20",
+    "language": "en",
+    "question": "Select exactly three projects with maximum total utility under a budget of 25. Each name is followed by cost and utility.\nA (2, 23), B (5, 25), C (14, 36), D (4, 15), E (6, 14), F (10, 25), G (4, 26), H (14, 32)",
+    "topic": "portfolio",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "B, C, G",
+      "R1": "A, C, G"
+    }
+  },
+  {
+    "id": "portfolio-21-ru",
+    "item_id": "portfolio-21",
+    "language": "ru",
+    "question": "Выберите ровно три проекта с максимальной суммарной полезностью при бюджете 24. После имени указаны затраты и полезность.\nA (6, 21), B (5, 17), C (6, 24), D (9, 32), E (13, 38), F (3, 25), G (6, 12), H (5, 34)",
+    "topic": "portfolio",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "E, F, H",
+      "R2": "C, E, H"
+    }
+  },
+  {
+    "id": "portfolio-21-en",
+    "item_id": "portfolio-21",
+    "language": "en",
+    "question": "Select exactly three projects with maximum total utility under a budget of 24. Each name is followed by cost and utility.\nA (6, 21), B (5, 17), C (6, 24), D (9, 32), E (13, 38), F (3, 25), G (6, 12), H (5, 34)",
+    "topic": "portfolio",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "E, F, H",
+      "R2": "C, E, H"
+    }
+  },
+  {
+    "id": "portfolio-22-ru",
+    "item_id": "portfolio-22",
+    "language": "ru",
+    "question": "Выберите ровно три проекта с максимальной суммарной полезностью при бюджете 21. После имени указаны затраты и полезность.\nA (14, 11), B (6, 27), C (5, 32), D (8, 12), E (10, 32), F (2, 9), G (8, 35), H (6, 9)",
+    "topic": "portfolio",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "B, C, G",
+      "R1": "B, C, E"
+    }
+  },
+  {
+    "id": "portfolio-22-en",
+    "item_id": "portfolio-22",
+    "language": "en",
+    "question": "Select exactly three projects with maximum total utility under a budget of 21. Each name is followed by cost and utility.\nA (14, 11), B (6, 27), C (5, 32), D (8, 12), E (10, 32), F (2, 9), G (8, 35), H (6, 9)",
+    "topic": "portfolio",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "B, C, G",
+      "R1": "B, C, E"
+    }
+  },
+  {
+    "id": "portfolio-23-ru",
+    "item_id": "portfolio-23",
+    "language": "ru",
+    "question": "Выберите ровно три проекта с максимальной суммарной полезностью при бюджете 16. После имени указаны затраты и полезность.\nA (12, 27), B (10, 9), C (3, 11), D (6, 25), E (8, 17), F (4, 38), G (10, 20), H (5, 15)",
+    "topic": "portfolio",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "D, F, H",
+      "R2": "C, D, F"
+    }
+  },
+  {
+    "id": "portfolio-23-en",
+    "item_id": "portfolio-23",
+    "language": "en",
+    "question": "Select exactly three projects with maximum total utility under a budget of 16. Each name is followed by cost and utility.\nA (12, 27), B (10, 9), C (3, 11), D (6, 25), E (8, 17), F (4, 38), G (10, 20), H (5, 15)",
+    "topic": "portfolio",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "D, F, H",
+      "R2": "C, D, F"
+    }
+  },
+  {
+    "id": "portfolio-24-ru",
+    "item_id": "portfolio-24",
+    "language": "ru",
+    "question": "Выберите ровно три проекта с максимальной суммарной полезностью при бюджете 25. После имени указаны затраты и полезность.\nA (12, 14), B (9, 34), C (10, 35), D (13, 19), E (6, 37), F (14, 10), G (6, 11), H (2, 9)",
+    "topic": "portfolio",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "B, C, E",
+      "R1": "C, E, G"
+    }
+  },
+  {
+    "id": "portfolio-24-en",
+    "item_id": "portfolio-24",
+    "language": "en",
+    "question": "Select exactly three projects with maximum total utility under a budget of 25. Each name is followed by cost and utility.\nA (12, 14), B (9, 34), C (10, 35), D (13, 19), E (6, 37), F (14, 10), G (6, 11), H (2, 9)",
+    "topic": "portfolio",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "B, C, E",
+      "R1": "C, E, G"
+    }
+  },
+  {
+    "id": "schedule-01-ru",
+    "item_id": "schedule-01",
+    "language": "ru",
+    "question": "Выберите ровно три непересекающиеся заявки с максимальной суммарной выгодой. Указаны начало, конец и выгода. Следующая заявка может начаться в момент окончания предыдущей.\nA (4, 6, 22), B (12, 16, 9), C (3, 8, 25), D (0, 4, 21), E (1, 3, 35), F (1, 5, 34), G (4, 7, 23), H (4, 10, 13)",
+    "topic": "schedule",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "B, C, E",
+      "R2": "B, E, G"
+    }
+  },
+  {
+    "id": "schedule-01-en",
+    "item_id": "schedule-01",
+    "language": "en",
+    "question": "Select exactly three non-overlapping jobs with maximum total reward. Each entry gives start, end and reward. A job may start when another ends.\nA (4, 6, 22), B (12, 16, 9), C (3, 8, 25), D (0, 4, 21), E (1, 3, 35), F (1, 5, 34), G (4, 7, 23), H (4, 10, 13)",
+    "topic": "schedule",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "B, C, E",
+      "R2": "B, E, G"
+    }
+  },
+  {
+    "id": "schedule-02-ru",
+    "item_id": "schedule-02",
+    "language": "ru",
+    "question": "Выберите ровно три непересекающиеся заявки с максимальной суммарной выгодой. Указаны начало, конец и выгода. Следующая заявка может начаться в момент окончания предыдущей.\nA (14, 17, 18), B (6, 9, 18), C (11, 13, 32), D (8, 11, 20), E (8, 14, 31), F (10, 15, 32), G (12, 16, 26), H (10, 12, 21)",
+    "topic": "schedule",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "A, C, D",
+      "R1": "A, B, C"
+    }
+  },
+  {
+    "id": "schedule-02-en",
+    "item_id": "schedule-02",
+    "language": "en",
+    "question": "Select exactly three non-overlapping jobs with maximum total reward. Each entry gives start, end and reward. A job may start when another ends.\nA (14, 17, 18), B (6, 9, 18), C (11, 13, 32), D (8, 11, 20), E (8, 14, 31), F (10, 15, 32), G (12, 16, 26), H (10, 12, 21)",
+    "topic": "schedule",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "A, C, D",
+      "R1": "A, B, C"
+    }
+  },
+  {
+    "id": "schedule-03-ru",
+    "item_id": "schedule-03",
+    "language": "ru",
+    "question": "Выберите ровно три непересекающиеся заявки с максимальной суммарной выгодой. Указаны начало, конец и выгода. Следующая заявка может начаться в момент окончания предыдущей.\nA (4, 10, 19), B (13, 15, 27), C (7, 9, 33), D (10, 12, 18), E (5, 11, 24), F (2, 5, 28), G (14, 19, 8), H (14, 19, 17)",
+    "topic": "schedule",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "B, C, F",
+      "R2": "B, E, F"
+    }
+  },
+  {
+    "id": "schedule-03-en",
+    "item_id": "schedule-03",
+    "language": "en",
+    "question": "Select exactly three non-overlapping jobs with maximum total reward. Each entry gives start, end and reward. A job may start when another ends.\nA (4, 10, 19), B (13, 15, 27), C (7, 9, 33), D (10, 12, 18), E (5, 11, 24), F (2, 5, 28), G (14, 19, 8), H (14, 19, 17)",
+    "topic": "schedule",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "B, C, F",
+      "R2": "B, E, F"
+    }
+  },
+  {
+    "id": "schedule-04-ru",
+    "item_id": "schedule-04",
+    "language": "ru",
+    "question": "Выберите ровно три непересекающиеся заявки с максимальной суммарной выгодой. Указаны начало, конец и выгода. Следующая заявка может начаться в момент окончания предыдущей.\nA (6, 9, 24), B (0, 3, 10), C (5, 9, 9), D (12, 16, 14), E (6, 12, 23), F (11, 17, 30), G (8, 10, 13), H (3, 9, 21)",
+    "topic": "schedule",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "A, B, F",
+      "R1": "B, F, H"
+    }
+  },
+  {
+    "id": "schedule-04-en",
+    "item_id": "schedule-04",
+    "language": "en",
+    "question": "Select exactly three non-overlapping jobs with maximum total reward. Each entry gives start, end and reward. A job may start when another ends.\nA (6, 9, 24), B (0, 3, 10), C (5, 9, 9), D (12, 16, 14), E (6, 12, 23), F (11, 17, 30), G (8, 10, 13), H (3, 9, 21)",
+    "topic": "schedule",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "A, B, F",
+      "R1": "B, F, H"
+    }
+  },
+  {
+    "id": "schedule-05-ru",
+    "item_id": "schedule-05",
+    "language": "ru",
+    "question": "Выберите ровно три непересекающиеся заявки с максимальной суммарной выгодой. Указаны начало, конец и выгода. Следующая заявка может начаться в момент окончания предыдущей.\nA (4, 10, 22), B (15, 21, 30), C (10, 14, 8), D (5, 8, 18), E (1, 6, 30), F (15, 21, 15), G (14, 19, 34), H (7, 10, 27)",
+    "topic": "schedule",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "E, G, H",
+      "R2": "B, E, H"
+    }
+  },
+  {
+    "id": "schedule-05-en",
+    "item_id": "schedule-05",
+    "language": "en",
+    "question": "Select exactly three non-overlapping jobs with maximum total reward. Each entry gives start, end and reward. A job may start when another ends.\nA (4, 10, 22), B (15, 21, 30), C (10, 14, 8), D (5, 8, 18), E (1, 6, 30), F (15, 21, 15), G (14, 19, 34), H (7, 10, 27)",
+    "topic": "schedule",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "E, G, H",
+      "R2": "B, E, H"
+    }
+  },
+  {
+    "id": "schedule-06-ru",
+    "item_id": "schedule-06",
+    "language": "ru",
+    "question": "Выберите ровно три непересекающиеся заявки с максимальной суммарной выгодой. Указаны начало, конец и выгода. Следующая заявка может начаться в момент окончания предыдущей.\nA (0, 2, 26), B (1, 3, 34), C (10, 13, 26), D (9, 11, 35), E (8, 14, 10), F (11, 14, 19), G (7, 9, 9), H (7, 12, 18)",
+    "topic": "schedule",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "B, D, F",
+      "R1": "A, D, F"
+    }
+  },
+  {
+    "id": "schedule-06-en",
+    "item_id": "schedule-06",
+    "language": "en",
+    "question": "Select exactly three non-overlapping jobs with maximum total reward. Each entry gives start, end and reward. A job may start when another ends.\nA (0, 2, 26), B (1, 3, 34), C (10, 13, 26), D (9, 11, 35), E (8, 14, 10), F (11, 14, 19), G (7, 9, 9), H (7, 12, 18)",
+    "topic": "schedule",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "B, D, F",
+      "R1": "A, D, F"
+    }
+  },
+  {
+    "id": "schedule-07-ru",
+    "item_id": "schedule-07",
+    "language": "ru",
+    "question": "Выберите ровно три непересекающиеся заявки с максимальной суммарной выгодой. Указаны начало, конец и выгода. Следующая заявка может начаться в момент окончания предыдущей.\nA (8, 14, 13), B (7, 9, 22), C (5, 9, 30), D (9, 13, 8), E (1, 6, 26), F (14, 16, 31), G (12, 18, 36), H (6, 12, 27)",
+    "topic": "schedule",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "E, G, H",
+      "R2": "B, E, G"
+    }
+  },
+  {
+    "id": "schedule-07-en",
+    "item_id": "schedule-07",
+    "language": "en",
+    "question": "Select exactly three non-overlapping jobs with maximum total reward. Each entry gives start, end and reward. A job may start when another ends.\nA (8, 14, 13), B (7, 9, 22), C (5, 9, 30), D (9, 13, 8), E (1, 6, 26), F (14, 16, 31), G (12, 18, 36), H (6, 12, 27)",
+    "topic": "schedule",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "E, G, H",
+      "R2": "B, E, G"
+    }
+  },
+  {
+    "id": "schedule-08-ru",
+    "item_id": "schedule-08",
+    "language": "ru",
+    "question": "Выберите ровно три непересекающиеся заявки с максимальной суммарной выгодой. Указаны начало, конец и выгода. Следующая заявка может начаться в момент окончания предыдущей.\nA (5, 10, 22), B (8, 11, 29), C (10, 13, 35), D (3, 8, 12), E (6, 8, 33), F (4, 6, 19), G (8, 13, 24), H (14, 18, 37)",
+    "topic": "schedule",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "C, E, H",
+      "R1": "B, E, H"
+    }
+  },
+  {
+    "id": "schedule-08-en",
+    "item_id": "schedule-08",
+    "language": "en",
+    "question": "Select exactly three non-overlapping jobs with maximum total reward. Each entry gives start, end and reward. A job may start when another ends.\nA (5, 10, 22), B (8, 11, 29), C (10, 13, 35), D (3, 8, 12), E (6, 8, 33), F (4, 6, 19), G (8, 13, 24), H (14, 18, 37)",
+    "topic": "schedule",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "C, E, H",
+      "R1": "B, E, H"
+    }
+  },
+  {
+    "id": "schedule-09-ru",
+    "item_id": "schedule-09",
+    "language": "ru",
+    "question": "Выберите ровно три непересекающиеся заявки с максимальной суммарной выгодой. Указаны начало, конец и выгода. Следующая заявка может начаться в момент окончания предыдущей.\nA (6, 12, 38), B (15, 20, 37), C (12, 18, 9), D (11, 16, 38), E (0, 2, 8), F (8, 13, 14), G (10, 13, 9), H (2, 5, 39)",
+    "topic": "schedule",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "A, B, H",
+      "R2": "B, F, H"
+    }
+  },
+  {
+    "id": "schedule-09-en",
+    "item_id": "schedule-09",
+    "language": "en",
+    "question": "Select exactly three non-overlapping jobs with maximum total reward. Each entry gives start, end and reward. A job may start when another ends.\nA (6, 12, 38), B (15, 20, 37), C (12, 18, 9), D (11, 16, 38), E (0, 2, 8), F (8, 13, 14), G (10, 13, 9), H (2, 5, 39)",
+    "topic": "schedule",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "A, B, H",
+      "R2": "B, F, H"
+    }
+  },
+  {
+    "id": "schedule-10-ru",
+    "item_id": "schedule-10",
+    "language": "ru",
+    "question": "Выберите ровно три непересекающиеся заявки с максимальной суммарной выгодой. Указаны начало, конец и выгода. Следующая заявка может начаться в момент окончания предыдущей.\nA (5, 8, 21), B (15, 20, 22), C (5, 11, 19), D (14, 18, 22), E (4, 6, 9), F (6, 9, 28), G (13, 16, 28), H (2, 6, 39)",
+    "topic": "schedule",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "F, G, H",
+      "R1": "B, F, H"
+    }
+  },
+  {
+    "id": "schedule-10-en",
+    "item_id": "schedule-10",
+    "language": "en",
+    "question": "Select exactly three non-overlapping jobs with maximum total reward. Each entry gives start, end and reward. A job may start when another ends.\nA (5, 8, 21), B (15, 20, 22), C (5, 11, 19), D (14, 18, 22), E (4, 6, 9), F (6, 9, 28), G (13, 16, 28), H (2, 6, 39)",
+    "topic": "schedule",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "F, G, H",
+      "R1": "B, F, H"
+    }
+  },
+  {
+    "id": "schedule-11-ru",
+    "item_id": "schedule-11",
+    "language": "ru",
+    "question": "Выберите ровно три непересекающиеся заявки с максимальной суммарной выгодой. Указаны начало, конец и выгода. Следующая заявка может начаться в момент окончания предыдущей.\nA (1, 5, 32), B (1, 7, 14), C (0, 2, 24), D (10, 12, 15), E (4, 8, 20), F (3, 5, 39), G (10, 14, 10), H (7, 13, 33)",
+    "topic": "schedule",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "C, F, H",
+      "R2": "C, D, F"
+    }
+  },
+  {
+    "id": "schedule-11-en",
+    "item_id": "schedule-11",
+    "language": "en",
+    "question": "Select exactly three non-overlapping jobs with maximum total reward. Each entry gives start, end and reward. A job may start when another ends.\nA (1, 5, 32), B (1, 7, 14), C (0, 2, 24), D (10, 12, 15), E (4, 8, 20), F (3, 5, 39), G (10, 14, 10), H (7, 13, 33)",
+    "topic": "schedule",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "C, F, H",
+      "R2": "C, D, F"
+    }
+  },
+  {
+    "id": "schedule-12-ru",
+    "item_id": "schedule-12",
+    "language": "ru",
+    "question": "Выберите ровно три непересекающиеся заявки с максимальной суммарной выгодой. Указаны начало, конец и выгода. Следующая заявка может начаться в момент окончания предыдущей.\nA (5, 8, 10), B (4, 7, 18), C (11, 16, 14), D (8, 11, 28), E (12, 17, 37), F (13, 19, 9), G (9, 12, 32), H (5, 8, 13)",
+    "topic": "schedule",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "B, E, G",
+      "R1": "B, D, E"
+    }
+  },
+  {
+    "id": "schedule-12-en",
+    "item_id": "schedule-12",
+    "language": "en",
+    "question": "Select exactly three non-overlapping jobs with maximum total reward. Each entry gives start, end and reward. A job may start when another ends.\nA (5, 8, 10), B (4, 7, 18), C (11, 16, 14), D (8, 11, 28), E (12, 17, 37), F (13, 19, 9), G (9, 12, 32), H (5, 8, 13)",
+    "topic": "schedule",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "B, E, G",
+      "R1": "B, D, E"
+    }
+  },
+  {
+    "id": "schedule-13-ru",
+    "item_id": "schedule-13",
+    "language": "ru",
+    "question": "Выберите ровно три непересекающиеся заявки с максимальной суммарной выгодой. Указаны начало, конец и выгода. Следующая заявка может начаться в момент окончания предыдущей.\nA (5, 8, 30), B (4, 6, 10), C (1, 3, 21), D (6, 12, 25), E (14, 18, 17), F (12, 17, 16), G (0, 4, 38), H (7, 10, 18)",
+    "topic": "schedule",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "A, E, G",
+      "R2": "A, F, G"
+    }
+  },
+  {
+    "id": "schedule-13-en",
+    "item_id": "schedule-13",
+    "language": "en",
+    "question": "Select exactly three non-overlapping jobs with maximum total reward. Each entry gives start, end and reward. A job may start when another ends.\nA (5, 8, 30), B (4, 6, 10), C (1, 3, 21), D (6, 12, 25), E (14, 18, 17), F (12, 17, 16), G (0, 4, 38), H (7, 10, 18)",
+    "topic": "schedule",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "A, E, G",
+      "R2": "A, F, G"
+    }
+  },
+  {
+    "id": "schedule-14-ru",
+    "item_id": "schedule-14",
+    "language": "ru",
+    "question": "Выберите ровно три непересекающиеся заявки с максимальной суммарной выгодой. Указаны начало, конец и выгода. Следующая заявка может начаться в момент окончания предыдущей.\nA (14, 17, 30), B (4, 7, 13), C (2, 5, 36), D (1, 4, 37), E (6, 8, 34), F (3, 6, 22), G (8, 10, 21), H (3, 9, 27)",
+    "topic": "schedule",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "A, D, E",
+      "R1": "A, C, E"
+    }
+  },
+  {
+    "id": "schedule-14-en",
+    "item_id": "schedule-14",
+    "language": "en",
+    "question": "Select exactly three non-overlapping jobs with maximum total reward. Each entry gives start, end and reward. A job may start when another ends.\nA (14, 17, 30), B (4, 7, 13), C (2, 5, 36), D (1, 4, 37), E (6, 8, 34), F (3, 6, 22), G (8, 10, 21), H (3, 9, 27)",
+    "topic": "schedule",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "A, D, E",
+      "R1": "A, C, E"
+    }
+  },
+  {
+    "id": "schedule-15-ru",
+    "item_id": "schedule-15",
+    "language": "ru",
+    "question": "Выберите ровно три непересекающиеся заявки с максимальной суммарной выгодой. Указаны начало, конец и выгода. Следующая заявка может начаться в момент окончания предыдущей.\nA (10, 16, 17), B (7, 13, 10), C (4, 6, 19), D (8, 13, 25), E (0, 5, 37), F (7, 11, 15), G (14, 16, 22), H (12, 14, 30)",
+    "topic": "schedule",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "E, G, H",
+      "R2": "D, E, G"
+    }
+  },
+  {
+    "id": "schedule-15-en",
+    "item_id": "schedule-15",
+    "language": "en",
+    "question": "Select exactly three non-overlapping jobs with maximum total reward. Each entry gives start, end and reward. A job may start when another ends.\nA (10, 16, 17), B (7, 13, 10), C (4, 6, 19), D (8, 13, 25), E (0, 5, 37), F (7, 11, 15), G (14, 16, 22), H (12, 14, 30)",
+    "topic": "schedule",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "E, G, H",
+      "R2": "D, E, G"
+    }
+  },
+  {
+    "id": "schedule-16-ru",
+    "item_id": "schedule-16",
+    "language": "ru",
+    "question": "Выберите ровно три непересекающиеся заявки с максимальной суммарной выгодой. Указаны начало, конец и выгода. Следующая заявка может начаться в момент окончания предыдущей.\nA (12, 14, 20), B (7, 10, 20), C (4, 7, 31), D (13, 15, 21), E (8, 11, 32), F (8, 14, 12), G (6, 11, 8), H (7, 12, 17)",
+    "topic": "schedule",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "C, D, E",
+      "R1": "A, C, E"
+    }
+  },
+  {
+    "id": "schedule-16-en",
+    "item_id": "schedule-16",
+    "language": "en",
+    "question": "Select exactly three non-overlapping jobs with maximum total reward. Each entry gives start, end and reward. A job may start when another ends.\nA (12, 14, 20), B (7, 10, 20), C (4, 7, 31), D (13, 15, 21), E (8, 11, 32), F (8, 14, 12), G (6, 11, 8), H (7, 12, 17)",
+    "topic": "schedule",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "C, D, E",
+      "R1": "A, C, E"
+    }
+  },
+  {
+    "id": "schedule-17-ru",
+    "item_id": "schedule-17",
+    "language": "ru",
+    "question": "Выберите ровно три непересекающиеся заявки с максимальной суммарной выгодой. Указаны начало, конец и выгода. Следующая заявка может начаться в момент окончания предыдущей.\nA (5, 7, 9), B (11, 13, 39), C (15, 17, 39), D (15, 17, 28), E (3, 7, 26), F (13, 19, 36), G (9, 12, 34), H (9, 15, 13)",
+    "topic": "schedule",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "B, C, E",
+      "R2": "B, E, F"
+    }
+  },
+  {
+    "id": "schedule-17-en",
+    "item_id": "schedule-17",
+    "language": "en",
+    "question": "Select exactly three non-overlapping jobs with maximum total reward. Each entry gives start, end and reward. A job may start when another ends.\nA (5, 7, 9), B (11, 13, 39), C (15, 17, 39), D (15, 17, 28), E (3, 7, 26), F (13, 19, 36), G (9, 12, 34), H (9, 15, 13)",
+    "topic": "schedule",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "B, C, E",
+      "R2": "B, E, F"
+    }
+  },
+  {
+    "id": "schedule-18-ru",
+    "item_id": "schedule-18",
+    "language": "ru",
+    "question": "Выберите ровно три непересекающиеся заявки с максимальной суммарной выгодой. Указаны начало, конец и выгода. Следующая заявка может начаться в момент окончания предыдущей.\nA (3, 6, 10), B (2, 4, 13), C (8, 10, 31), D (7, 12, 27), E (14, 16, 39), F (1, 7, 23), G (5, 8, 28), H (15, 18, 28)",
+    "topic": "schedule",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "C, E, G",
+      "R1": "C, E, F"
+    }
+  },
+  {
+    "id": "schedule-18-en",
+    "item_id": "schedule-18",
+    "language": "en",
+    "question": "Select exactly three non-overlapping jobs with maximum total reward. Each entry gives start, end and reward. A job may start when another ends.\nA (3, 6, 10), B (2, 4, 13), C (8, 10, 31), D (7, 12, 27), E (14, 16, 39), F (1, 7, 23), G (5, 8, 28), H (15, 18, 28)",
+    "topic": "schedule",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "C, E, G",
+      "R1": "C, E, F"
+    }
+  },
+  {
+    "id": "schedule-19-ru",
+    "item_id": "schedule-19",
+    "language": "ru",
+    "question": "Выберите ровно три непересекающиеся заявки с максимальной суммарной выгодой. Указаны начало, конец и выгода. Следующая заявка может начаться в момент окончания предыдущей.\nA (8, 11, 16), B (9, 11, 38), C (14, 19, 14), D (3, 9, 36), E (4, 6, 11), F (5, 7, 30), G (10, 15, 13), H (7, 9, 28)",
+    "topic": "schedule",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "B, F, H",
+      "R2": "B, C, D"
+    }
+  },
+  {
+    "id": "schedule-19-en",
+    "item_id": "schedule-19",
+    "language": "en",
+    "question": "Select exactly three non-overlapping jobs with maximum total reward. Each entry gives start, end and reward. A job may start when another ends.\nA (8, 11, 16), B (9, 11, 38), C (14, 19, 14), D (3, 9, 36), E (4, 6, 11), F (5, 7, 30), G (10, 15, 13), H (7, 9, 28)",
+    "topic": "schedule",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "B, F, H",
+      "R2": "B, C, D"
+    }
+  },
+  {
+    "id": "schedule-20-ru",
+    "item_id": "schedule-20",
+    "language": "ru",
+    "question": "Выберите ровно три непересекающиеся заявки с максимальной суммарной выгодой. Указаны начало, конец и выгода. Следующая заявка может начаться в момент окончания предыдущей.\nA (5, 11, 25), B (6, 11, 13), C (11, 15, 28), D (7, 9, 17), E (8, 10, 14), F (1, 6, 16), G (4, 7, 30), H (11, 13, 36)",
+    "topic": "schedule",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "D, G, H",
+      "R1": "E, G, H"
+    }
+  },
+  {
+    "id": "schedule-20-en",
+    "item_id": "schedule-20",
+    "language": "en",
+    "question": "Select exactly three non-overlapping jobs with maximum total reward. Each entry gives start, end and reward. A job may start when another ends.\nA (5, 11, 25), B (6, 11, 13), C (11, 15, 28), D (7, 9, 17), E (8, 10, 14), F (1, 6, 16), G (4, 7, 30), H (11, 13, 36)",
+    "topic": "schedule",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "D, G, H",
+      "R1": "E, G, H"
+    }
+  },
+  {
+    "id": "schedule-21-ru",
+    "item_id": "schedule-21",
+    "language": "ru",
+    "question": "Выберите ровно три непересекающиеся заявки с максимальной суммарной выгодой. Указаны начало, конец и выгода. Следующая заявка может начаться в момент окончания предыдущей.\nA (5, 8, 13), B (15, 18, 9), C (5, 10, 22), D (0, 4, 34), E (11, 17, 30), F (11, 16, 22), G (1, 5, 37), H (2, 4, 20)",
+    "topic": "schedule",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "C, E, G",
+      "R2": "C, D, E"
+    }
+  },
+  {
+    "id": "schedule-21-en",
+    "item_id": "schedule-21",
+    "language": "en",
+    "question": "Select exactly three non-overlapping jobs with maximum total reward. Each entry gives start, end and reward. A job may start when another ends.\nA (5, 8, 13), B (15, 18, 9), C (5, 10, 22), D (0, 4, 34), E (11, 17, 30), F (11, 16, 22), G (1, 5, 37), H (2, 4, 20)",
+    "topic": "schedule",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "C, E, G",
+      "R2": "C, D, E"
+    }
+  },
+  {
+    "id": "schedule-22-ru",
+    "item_id": "schedule-22",
+    "language": "ru",
+    "question": "Выберите ровно три непересекающиеся заявки с максимальной суммарной выгодой. Указаны начало, конец и выгода. Следующая заявка может начаться в момент окончания предыдущей.\nA (13, 18, 14), B (13, 15, 18), C (5, 11, 39), D (12, 18, 34), E (0, 5, 32), F (4, 6, 27), G (15, 18, 22), H (15, 21, 36)",
+    "topic": "schedule",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "C, E, H",
+      "R1": "C, D, E"
+    }
+  },
+  {
+    "id": "schedule-22-en",
+    "item_id": "schedule-22",
+    "language": "en",
+    "question": "Select exactly three non-overlapping jobs with maximum total reward. Each entry gives start, end and reward. A job may start when another ends.\nA (13, 18, 14), B (13, 15, 18), C (5, 11, 39), D (12, 18, 34), E (0, 5, 32), F (4, 6, 27), G (15, 18, 22), H (15, 21, 36)",
+    "topic": "schedule",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "C, E, H",
+      "R1": "C, D, E"
+    }
+  },
+  {
+    "id": "schedule-23-ru",
+    "item_id": "schedule-23",
+    "language": "ru",
+    "question": "Выберите ровно три непересекающиеся заявки с максимальной суммарной выгодой. Указаны начало, конец и выгода. Следующая заявка может начаться в момент окончания предыдущей.\nA (13, 15, 15), B (13, 16, 22), C (1, 4, 32), D (9, 12, 27), E (9, 15, 31), F (12, 15, 9), G (11, 14, 36), H (0, 5, 14)",
+    "topic": "schedule",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "B, C, D",
+      "R2": "A, C, D"
+    }
+  },
+  {
+    "id": "schedule-23-en",
+    "item_id": "schedule-23",
+    "language": "en",
+    "question": "Select exactly three non-overlapping jobs with maximum total reward. Each entry gives start, end and reward. A job may start when another ends.\nA (13, 15, 15), B (13, 16, 22), C (1, 4, 32), D (9, 12, 27), E (9, 15, 31), F (12, 15, 9), G (11, 14, 36), H (0, 5, 14)",
+    "topic": "schedule",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "B, C, D",
+      "R2": "A, C, D"
+    }
+  },
+  {
+    "id": "schedule-24-ru",
+    "item_id": "schedule-24",
+    "language": "ru",
+    "question": "Выберите ровно три непересекающиеся заявки с максимальной суммарной выгодой. Указаны начало, конец и выгода. Следующая заявка может начаться в момент окончания предыдущей.\nA (14, 17, 23), B (0, 4, 28), C (0, 2, 38), D (8, 13, 25), E (4, 8, 13), F (3, 7, 17), G (3, 5, 29), H (7, 9, 21)",
+    "topic": "schedule",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "C, D, G",
+      "R1": "A, C, G"
+    }
+  },
+  {
+    "id": "schedule-24-en",
+    "item_id": "schedule-24",
+    "language": "en",
+    "question": "Select exactly three non-overlapping jobs with maximum total reward. Each entry gives start, end and reward. A job may start when another ends.\nA (14, 17, 23), B (0, 4, 28), C (0, 2, 38), D (8, 13, 25), E (4, 8, 13), F (3, 7, 17), G (3, 5, 29), H (7, 9, 21)",
+    "topic": "schedule",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "C, D, G",
+      "R1": "A, C, G"
+    }
+  },
+  {
+    "id": "assignment-01-ru",
+    "item_id": "assignment-01",
+    "language": "ru",
+    "question": "Назначьте четырём работникам по одной разной работе с минимальной суммой затрат. Строки матрицы — работники по порядку, столбцы — работы A, B, C, D. В ответе работы перечислены в порядке работников.\n6 22 8 15\n1 14 5 12\n24 19 2 11\n6 17 8 5",
+    "topic": "assignment",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "A, B, C, D",
+      "R2": "B, A, C, D"
+    }
+  },
+  {
+    "id": "assignment-01-en",
+    "item_id": "assignment-01",
+    "language": "en",
+    "question": "Assign one distinct job to each of four workers to minimize total cost. Rows are workers in order and columns are jobs A, B, C, D. The proposed assignments list jobs in worker order.\n6 22 8 15\n1 14 5 12\n24 19 2 11\n6 17 8 5",
+    "topic": "assignment",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "A, B, C, D",
+      "R2": "B, A, C, D"
+    }
+  },
+  {
+    "id": "assignment-02-ru",
+    "item_id": "assignment-02",
+    "language": "ru",
+    "question": "Назначьте четырём работникам по одной разной работе с минимальной суммой затрат. Строки матрицы — работники по порядку, столбцы — работы A, B, C, D. В ответе работы перечислены в порядке работников.\n19 20 10 17\n19 12 7 16\n21 2 9 11\n18 19 14 6",
+    "topic": "assignment",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "A, C, B, D",
+      "R1": "C, A, B, D"
+    }
+  },
+  {
+    "id": "assignment-02-en",
+    "item_id": "assignment-02",
+    "language": "en",
+    "question": "Assign one distinct job to each of four workers to minimize total cost. Rows are workers in order and columns are jobs A, B, C, D. The proposed assignments list jobs in worker order.\n19 20 10 17\n19 12 7 16\n21 2 9 11\n18 19 14 6",
+    "topic": "assignment",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "A, C, B, D",
+      "R1": "C, A, B, D"
+    }
+  },
+  {
+    "id": "assignment-03-ru",
+    "item_id": "assignment-03",
+    "language": "ru",
+    "question": "Назначьте четырём работникам по одной разной работе с минимальной суммой затрат. Строки матрицы — работники по порядку, столбцы — работы A, B, C, D. В ответе работы перечислены в порядке работников.\n23 19 14 9\n18 18 10 16\n24 1 15 15\n7 2 15 4",
+    "topic": "assignment",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "D, C, B, A",
+      "R2": "C, A, B, D"
+    }
+  },
+  {
+    "id": "assignment-03-en",
+    "item_id": "assignment-03",
+    "language": "en",
+    "question": "Assign one distinct job to each of four workers to minimize total cost. Rows are workers in order and columns are jobs A, B, C, D. The proposed assignments list jobs in worker order.\n23 19 14 9\n18 18 10 16\n24 1 15 15\n7 2 15 4",
+    "topic": "assignment",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "D, C, B, A",
+      "R2": "C, A, B, D"
+    }
+  },
+  {
+    "id": "assignment-04-ru",
+    "item_id": "assignment-04",
+    "language": "ru",
+    "question": "Назначьте четырём работникам по одной разной работе с минимальной суммой затрат. Строки матрицы — работники по порядку, столбцы — работы A, B, C, D. В ответе работы перечислены в порядке работников.\n9 18 14 9\n2 20 11 21\n14 4 21 23\n3 24 3 12",
+    "topic": "assignment",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "D, A, B, C",
+      "R1": "D, C, B, A"
+    }
+  },
+  {
+    "id": "assignment-04-en",
+    "item_id": "assignment-04",
+    "language": "en",
+    "question": "Assign one distinct job to each of four workers to minimize total cost. Rows are workers in order and columns are jobs A, B, C, D. The proposed assignments list jobs in worker order.\n9 18 14 9\n2 20 11 21\n14 4 21 23\n3 24 3 12",
+    "topic": "assignment",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "D, A, B, C",
+      "R1": "D, C, B, A"
+    }
+  },
+  {
+    "id": "assignment-05-ru",
+    "item_id": "assignment-05",
+    "language": "ru",
+    "question": "Назначьте четырём работникам по одной разной работе с минимальной суммой затрат. Строки матрицы — работники по порядку, столбцы — работы A, B, C, D. В ответе работы перечислены в порядке работников.\n19 9 3 22\n4 4 4 17\n6 16 9 17\n14 8 20 3",
+    "topic": "assignment",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "C, B, A, D",
+      "R2": "B, C, A, D"
+    }
+  },
+  {
+    "id": "assignment-05-en",
+    "item_id": "assignment-05",
+    "language": "en",
+    "question": "Assign one distinct job to each of four workers to minimize total cost. Rows are workers in order and columns are jobs A, B, C, D. The proposed assignments list jobs in worker order.\n19 9 3 22\n4 4 4 17\n6 16 9 17\n14 8 20 3",
+    "topic": "assignment",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "C, B, A, D",
+      "R2": "B, C, A, D"
+    }
+  },
+  {
+    "id": "assignment-06-ru",
+    "item_id": "assignment-06",
+    "language": "ru",
+    "question": "Назначьте четырём работникам по одной разной работе с минимальной суммой затрат. Строки матрицы — работники по порядку, столбцы — работы A, B, C, D. В ответе работы перечислены в порядке работников.\n2 20 23 4\n19 12 8 4\n7 11 15 14\n21 10 8 14",
+    "topic": "assignment",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "A, D, B, C",
+      "R1": "D, C, A, B"
+    }
+  },
+  {
+    "id": "assignment-06-en",
+    "item_id": "assignment-06",
+    "language": "en",
+    "question": "Assign one distinct job to each of four workers to minimize total cost. Rows are workers in order and columns are jobs A, B, C, D. The proposed assignments list jobs in worker order.\n2 20 23 4\n19 12 8 4\n7 11 15 14\n21 10 8 14",
+    "topic": "assignment",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "A, D, B, C",
+      "R1": "D, C, A, B"
+    }
+  },
+  {
+    "id": "assignment-07-ru",
+    "item_id": "assignment-07",
+    "language": "ru",
+    "question": "Назначьте четырём работникам по одной разной работе с минимальной суммой затрат. Строки матрицы — работники по порядку, столбцы — работы A, B, C, D. В ответе работы перечислены в порядке работников.\n17 16 22 11\n12 10 7 2\n6 16 4 2\n3 21 16 1",
+    "topic": "assignment",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "B, D, C, A",
+      "R2": "B, C, D, A"
+    }
+  },
+  {
+    "id": "assignment-07-en",
+    "item_id": "assignment-07",
+    "language": "en",
+    "question": "Assign one distinct job to each of four workers to minimize total cost. Rows are workers in order and columns are jobs A, B, C, D. The proposed assignments list jobs in worker order.\n17 16 22 11\n12 10 7 2\n6 16 4 2\n3 21 16 1",
+    "topic": "assignment",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "B, D, C, A",
+      "R2": "B, C, D, A"
+    }
+  },
+  {
+    "id": "assignment-08-ru",
+    "item_id": "assignment-08",
+    "language": "ru",
+    "question": "Назначьте четырём работникам по одной разной работе с минимальной суммой затрат. Строки матрицы — работники по порядку, столбцы — работы A, B, C, D. В ответе работы перечислены в порядке работников.\n5 20 4 6\n10 11 2 1\n13 9 18 20\n10 5 16 6",
+    "topic": "assignment",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "A, C, B, D",
+      "R1": "C, D, A, B"
+    }
+  },
+  {
+    "id": "assignment-08-en",
+    "item_id": "assignment-08",
+    "language": "en",
+    "question": "Assign one distinct job to each of four workers to minimize total cost. Rows are workers in order and columns are jobs A, B, C, D. The proposed assignments list jobs in worker order.\n5 20 4 6\n10 11 2 1\n13 9 18 20\n10 5 16 6",
+    "topic": "assignment",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "A, C, B, D",
+      "R1": "C, D, A, B"
+    }
+  },
+  {
+    "id": "assignment-09-ru",
+    "item_id": "assignment-09",
+    "language": "ru",
+    "question": "Назначьте четырём работникам по одной разной работе с минимальной суммой затрат. Строки матрицы — работники по порядку, столбцы — работы A, B, C, D. В ответе работы перечислены в порядке работников.\n15 23 13 16\n22 19 19 1\n4 19 16 4\n18 10 10 5",
+    "topic": "assignment",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "C, D, A, B",
+      "R2": "B, D, A, C"
+    }
+  },
+  {
+    "id": "assignment-09-en",
+    "item_id": "assignment-09",
+    "language": "en",
+    "question": "Assign one distinct job to each of four workers to minimize total cost. Rows are workers in order and columns are jobs A, B, C, D. The proposed assignments list jobs in worker order.\n15 23 13 16\n22 19 19 1\n4 19 16 4\n18 10 10 5",
+    "topic": "assignment",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "C, D, A, B",
+      "R2": "B, D, A, C"
+    }
+  },
+  {
+    "id": "assignment-10-ru",
+    "item_id": "assignment-10",
+    "language": "ru",
+    "question": "Назначьте четырём работникам по одной разной работе с минимальной суммой затрат. Строки матрицы — работники по порядку, столбцы — работы A, B, C, D. В ответе работы перечислены в порядке работников.\n5 14 12 9\n16 1 1 3\n11 12 15 2\n20 10 12 22",
+    "topic": "assignment",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "A, C, D, B",
+      "R1": "A, B, D, C"
+    }
+  },
+  {
+    "id": "assignment-10-en",
+    "item_id": "assignment-10",
+    "language": "en",
+    "question": "Assign one distinct job to each of four workers to minimize total cost. Rows are workers in order and columns are jobs A, B, C, D. The proposed assignments list jobs in worker order.\n5 14 12 9\n16 1 1 3\n11 12 15 2\n20 10 12 22",
+    "topic": "assignment",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "A, C, D, B",
+      "R1": "A, B, D, C"
+    }
+  },
+  {
+    "id": "assignment-11-ru",
+    "item_id": "assignment-11",
+    "language": "ru",
+    "question": "Назначьте четырём работникам по одной разной работе с минимальной суммой затрат. Строки матрицы — работники по порядку, столбцы — работы A, B, C, D. В ответе работы перечислены в порядке работников.\n6 18 20 3\n8 7 18 13\n14 10 10 11\n6 4 8 22",
+    "topic": "assignment",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "D, A, C, B",
+      "R2": "D, B, C, A"
+    }
+  },
+  {
+    "id": "assignment-11-en",
+    "item_id": "assignment-11",
+    "language": "en",
+    "question": "Assign one distinct job to each of four workers to minimize total cost. Rows are workers in order and columns are jobs A, B, C, D. The proposed assignments list jobs in worker order.\n6 18 20 3\n8 7 18 13\n14 10 10 11\n6 4 8 22",
+    "topic": "assignment",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "D, A, C, B",
+      "R2": "D, B, C, A"
+    }
+  },
+  {
+    "id": "assignment-12-ru",
+    "item_id": "assignment-12",
+    "language": "ru",
+    "question": "Назначьте четырём работникам по одной разной работе с минимальной суммой затрат. Строки матрицы — работники по порядку, столбцы — работы A, B, C, D. В ответе работы перечислены в порядке работников.\n7 6 4 21\n11 18 23 10\n15 19 22 15\n19 12 5 14",
+    "topic": "assignment",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "B, D, A, C",
+      "R1": "B, A, D, C"
+    }
+  },
+  {
+    "id": "assignment-12-en",
+    "item_id": "assignment-12",
+    "language": "en",
+    "question": "Assign one distinct job to each of four workers to minimize total cost. Rows are workers in order and columns are jobs A, B, C, D. The proposed assignments list jobs in worker order.\n7 6 4 21\n11 18 23 10\n15 19 22 15\n19 12 5 14",
+    "topic": "assignment",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "B, D, A, C",
+      "R1": "B, A, D, C"
+    }
+  },
+  {
+    "id": "assignment-13-ru",
+    "item_id": "assignment-13",
+    "language": "ru",
+    "question": "Назначьте четырём работникам по одной разной работе с минимальной суммой затрат. Строки матрицы — работники по порядку, столбцы — работы A, B, C, D. В ответе работы перечислены в порядке работников.\n14 8 2 10\n14 15 24 16\n10 2 20 11\n14 11 23 20",
+    "topic": "assignment",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "C, D, B, A",
+      "R2": "C, A, B, D"
+    }
+  },
+  {
+    "id": "assignment-13-en",
+    "item_id": "assignment-13",
+    "language": "en",
+    "question": "Assign one distinct job to each of four workers to minimize total cost. Rows are workers in order and columns are jobs A, B, C, D. The proposed assignments list jobs in worker order.\n14 8 2 10\n14 15 24 16\n10 2 20 11\n14 11 23 20",
+    "topic": "assignment",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "C, D, B, A",
+      "R2": "C, A, B, D"
+    }
+  },
+  {
+    "id": "assignment-14-ru",
+    "item_id": "assignment-14",
+    "language": "ru",
+    "question": "Назначьте четырём работникам по одной разной работе с минимальной суммой затрат. Строки матрицы — работники по порядку, столбцы — работы A, B, C, D. В ответе работы перечислены в порядке работников.\n9 13 12 5\n10 1 7 12\n15 7 7 5\n20 19 20 21",
+    "topic": "assignment",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "D, B, C, A",
+      "R1": "A, B, D, C"
+    }
+  },
+  {
+    "id": "assignment-14-en",
+    "item_id": "assignment-14",
+    "language": "en",
+    "question": "Assign one distinct job to each of four workers to minimize total cost. Rows are workers in order and columns are jobs A, B, C, D. The proposed assignments list jobs in worker order.\n9 13 12 5\n10 1 7 12\n15 7 7 5\n20 19 20 21",
+    "topic": "assignment",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "D, B, C, A",
+      "R1": "A, B, D, C"
+    }
+  },
+  {
+    "id": "assignment-15-ru",
+    "item_id": "assignment-15",
+    "language": "ru",
+    "question": "Назначьте четырём работникам по одной разной работе с минимальной суммой затрат. Строки матрицы — работники по порядку, столбцы — работы A, B, C, D. В ответе работы перечислены в порядке работников.\n23 20 19 5\n20 10 19 14\n1 22 4 20\n1 20 22 10",
+    "topic": "assignment",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "D, B, C, A",
+      "R2": "D, B, A, C"
+    }
+  },
+  {
+    "id": "assignment-15-en",
+    "item_id": "assignment-15",
+    "language": "en",
+    "question": "Assign one distinct job to each of four workers to minimize total cost. Rows are workers in order and columns are jobs A, B, C, D. The proposed assignments list jobs in worker order.\n23 20 19 5\n20 10 19 14\n1 22 4 20\n1 20 22 10",
+    "topic": "assignment",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "D, B, C, A",
+      "R2": "D, B, A, C"
+    }
+  },
+  {
+    "id": "assignment-16-ru",
+    "item_id": "assignment-16",
+    "language": "ru",
+    "question": "Назначьте четырём работникам по одной разной работе с минимальной суммой затрат. Строки матрицы — работники по порядку, столбцы — работы A, B, C, D. В ответе работы перечислены в порядке работников.\n4 10 4 22\n12 24 20 15\n1 16 12 8\n17 5 14 4",
+    "topic": "assignment",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "C, D, A, B",
+      "R1": "C, A, D, B"
+    }
+  },
+  {
+    "id": "assignment-16-en",
+    "item_id": "assignment-16",
+    "language": "en",
+    "question": "Assign one distinct job to each of four workers to minimize total cost. Rows are workers in order and columns are jobs A, B, C, D. The proposed assignments list jobs in worker order.\n4 10 4 22\n12 24 20 15\n1 16 12 8\n17 5 14 4",
+    "topic": "assignment",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "C, D, A, B",
+      "R1": "C, A, D, B"
+    }
+  },
+  {
+    "id": "assignment-17-ru",
+    "item_id": "assignment-17",
+    "language": "ru",
+    "question": "Назначьте четырём работникам по одной разной работе с минимальной суммой затрат. Строки матрицы — работники по порядку, столбцы — работы A, B, C, D. В ответе работы перечислены в порядке работников.\n13 9 1 23\n12 8 19 15\n7 2 24 8\n11 7 2 7",
+    "topic": "assignment",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "C, A, B, D",
+      "R2": "C, B, A, D"
+    }
+  },
+  {
+    "id": "assignment-17-en",
+    "item_id": "assignment-17",
+    "language": "en",
+    "question": "Assign one distinct job to each of four workers to minimize total cost. Rows are workers in order and columns are jobs A, B, C, D. The proposed assignments list jobs in worker order.\n13 9 1 23\n12 8 19 15\n7 2 24 8\n11 7 2 7",
+    "topic": "assignment",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "C, A, B, D",
+      "R2": "C, B, A, D"
+    }
+  },
+  {
+    "id": "assignment-18-ru",
+    "item_id": "assignment-18",
+    "language": "ru",
+    "question": "Назначьте четырём работникам по одной разной работе с минимальной суммой затрат. Строки матрицы — работники по порядку, столбцы — работы A, B, C, D. В ответе работы перечислены в порядке работников.\n13 1 8 21\n9 8 17 23\n4 19 15 5\n21 16 4 16",
+    "topic": "assignment",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "B, A, D, C",
+      "R1": "A, B, D, C"
+    }
+  },
+  {
+    "id": "assignment-18-en",
+    "item_id": "assignment-18",
+    "language": "en",
+    "question": "Assign one distinct job to each of four workers to minimize total cost. Rows are workers in order and columns are jobs A, B, C, D. The proposed assignments list jobs in worker order.\n13 1 8 21\n9 8 17 23\n4 19 15 5\n21 16 4 16",
+    "topic": "assignment",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "B, A, D, C",
+      "R1": "A, B, D, C"
+    }
+  },
+  {
+    "id": "assignment-19-ru",
+    "item_id": "assignment-19",
+    "language": "ru",
+    "question": "Назначьте четырём работникам по одной разной работе с минимальной суммой затрат. Строки матрицы — работники по порядку, столбцы — работы A, B, C, D. В ответе работы перечислены в порядке работников.\n11 12 24 7\n20 21 2 5\n4 13 9 8\n16 8 5 8",
+    "topic": "assignment",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "D, C, A, B",
+      "R2": "B, C, A, D"
+    }
+  },
+  {
+    "id": "assignment-19-en",
+    "item_id": "assignment-19",
+    "language": "en",
+    "question": "Assign one distinct job to each of four workers to minimize total cost. Rows are workers in order and columns are jobs A, B, C, D. The proposed assignments list jobs in worker order.\n11 12 24 7\n20 21 2 5\n4 13 9 8\n16 8 5 8",
+    "topic": "assignment",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "D, C, A, B",
+      "R2": "B, C, A, D"
+    }
+  },
+  {
+    "id": "assignment-20-ru",
+    "item_id": "assignment-20",
+    "language": "ru",
+    "question": "Назначьте четырём работникам по одной разной работе с минимальной суммой затрат. Строки матрицы — работники по порядку, столбцы — работы A, B, C, D. В ответе работы перечислены в порядке работников.\n6 14 13 4\n18 23 8 15\n8 14 10 13\n24 12 12 15",
+    "topic": "assignment",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "D, C, A, B",
+      "R1": "A, C, D, B"
+    }
+  },
+  {
+    "id": "assignment-20-en",
+    "item_id": "assignment-20",
+    "language": "en",
+    "question": "Assign one distinct job to each of four workers to minimize total cost. Rows are workers in order and columns are jobs A, B, C, D. The proposed assignments list jobs in worker order.\n6 14 13 4\n18 23 8 15\n8 14 10 13\n24 12 12 15",
+    "topic": "assignment",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "D, C, A, B",
+      "R1": "A, C, D, B"
+    }
+  },
+  {
+    "id": "assignment-21-ru",
+    "item_id": "assignment-21",
+    "language": "ru",
+    "question": "Назначьте четырём работникам по одной разной работе с минимальной суммой затрат. Строки матрицы — работники по порядку, столбцы — работы A, B, C, D. В ответе работы перечислены в порядке работников.\n24 23 12 1\n13 18 18 21\n4 10 18 13\n4 5 19 13",
+    "topic": "assignment",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "D, C, A, B",
+      "R2": "D, C, B, A"
+    }
+  },
+  {
+    "id": "assignment-21-en",
+    "item_id": "assignment-21",
+    "language": "en",
+    "question": "Assign one distinct job to each of four workers to minimize total cost. Rows are workers in order and columns are jobs A, B, C, D. The proposed assignments list jobs in worker order.\n24 23 12 1\n13 18 18 21\n4 10 18 13\n4 5 19 13",
+    "topic": "assignment",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "D, C, A, B",
+      "R2": "D, C, B, A"
+    }
+  },
+  {
+    "id": "assignment-22-ru",
+    "item_id": "assignment-22",
+    "language": "ru",
+    "question": "Назначьте четырём работникам по одной разной работе с минимальной суммой затрат. Строки матрицы — работники по порядку, столбцы — работы A, B, C, D. В ответе работы перечислены в порядке работников.\n19 15 4 7\n14 13 3 8\n20 24 20 9\n9 4 11 21",
+    "topic": "assignment",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "C, A, D, B",
+      "R1": "D, C, A, B"
+    }
+  },
+  {
+    "id": "assignment-22-en",
+    "item_id": "assignment-22",
+    "language": "en",
+    "question": "Assign one distinct job to each of four workers to minimize total cost. Rows are workers in order and columns are jobs A, B, C, D. The proposed assignments list jobs in worker order.\n19 15 4 7\n14 13 3 8\n20 24 20 9\n9 4 11 21",
+    "topic": "assignment",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "C, A, D, B",
+      "R1": "D, C, A, B"
+    }
+  },
+  {
+    "id": "assignment-23-ru",
+    "item_id": "assignment-23",
+    "language": "ru",
+    "question": "Назначьте четырём работникам по одной разной работе с минимальной суммой затрат. Строки матрицы — работники по порядку, столбцы — работы A, B, C, D. В ответе работы перечислены в порядке работников.\n4 18 17 17\n19 19 14 2\n9 12 5 17\n19 24 2 7",
+    "topic": "assignment",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "A, D, B, C",
+      "R2": "B, D, A, C"
+    }
+  },
+  {
+    "id": "assignment-23-en",
+    "item_id": "assignment-23",
+    "language": "en",
+    "question": "Assign one distinct job to each of four workers to minimize total cost. Rows are workers in order and columns are jobs A, B, C, D. The proposed assignments list jobs in worker order.\n4 18 17 17\n19 19 14 2\n9 12 5 17\n19 24 2 7",
+    "topic": "assignment",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "A, D, B, C",
+      "R2": "B, D, A, C"
+    }
+  },
+  {
+    "id": "assignment-24-ru",
+    "item_id": "assignment-24",
+    "language": "ru",
+    "question": "Назначьте четырём работникам по одной разной работе с минимальной суммой затрат. Строки матрицы — работники по порядку, столбцы — работы A, B, C, D. В ответе работы перечислены в порядке работников.\n16 23 5 20\n6 2 3 6\n21 3 17 22\n5 19 9 10",
+    "topic": "assignment",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "C, D, B, A",
+      "R1": "C, A, B, D"
+    }
+  },
+  {
+    "id": "assignment-24-en",
+    "item_id": "assignment-24",
+    "language": "en",
+    "question": "Assign one distinct job to each of four workers to minimize total cost. Rows are workers in order and columns are jobs A, B, C, D. The proposed assignments list jobs in worker order.\n16 23 5 20\n6 2 3 6\n21 3 17 22\n5 19 9 10",
+    "topic": "assignment",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "C, D, B, A",
+      "R1": "C, A, B, D"
+    }
+  },
+  {
+    "id": "route-01-ru",
+    "item_id": "route-01",
+    "language": "ru",
+    "question": "Найдите путь из S в T с минимальной суммой весов. Ниже перечислены все направленные рёбра и их веса.\nS→A 10, S→B 13, S→C 4, A→D 15, A→E 21, A→F 14, B→D 10, B→E 11, B→F 14, C→D 6, C→E 14, C→F 3, D→T 9, E→T 8, F→T 10",
+    "topic": "route",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "S → C → F → T",
+      "R2": "S → C → D → T"
+    }
+  },
+  {
+    "id": "route-01-en",
+    "item_id": "route-01",
+    "language": "en",
+    "question": "Find a path from S to T of minimum total weight. All directed edges and their weights are listed below.\nS→A 10, S→B 13, S→C 4, A→D 15, A→E 21, A→F 14, B→D 10, B→E 11, B→F 14, C→D 6, C→E 14, C→F 3, D→T 9, E→T 8, F→T 10",
+    "topic": "route",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "S → C → F → T",
+      "R2": "S → C → D → T"
+    }
+  },
+  {
+    "id": "route-02-ru",
+    "item_id": "route-02",
+    "language": "ru",
+    "question": "Найдите путь из S в T с минимальной суммой весов. Ниже перечислены все направленные рёбра и их веса.\nS→A 20, S→B 7, S→C 10, A→D 8, A→E 11, A→F 20, B→D 22, B→E 24, B→F 22, C→D 12, C→E 12, C→F 8, D→T 12, E→T 16, F→T 13",
+    "topic": "route",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "S → C → F → T",
+      "R1": "S → C → D → T"
+    }
+  },
+  {
+    "id": "route-02-en",
+    "item_id": "route-02",
+    "language": "en",
+    "question": "Find a path from S to T of minimum total weight. All directed edges and their weights are listed below.\nS→A 20, S→B 7, S→C 10, A→D 8, A→E 11, A→F 20, B→D 22, B→E 24, B→F 22, C→D 12, C→E 12, C→F 8, D→T 12, E→T 16, F→T 13",
+    "topic": "route",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "S → C → F → T",
+      "R1": "S → C → D → T"
+    }
+  },
+  {
+    "id": "route-03-ru",
+    "item_id": "route-03",
+    "language": "ru",
+    "question": "Найдите путь из S в T с минимальной суммой весов. Ниже перечислены все направленные рёбра и их веса.\nS→A 21, S→B 2, S→C 22, A→D 18, A→E 20, A→F 10, B→D 21, B→E 4, B→F 7, C→D 18, C→E 12, C→F 21, D→T 16, E→T 5, F→T 11",
+    "topic": "route",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "S → B → E → T",
+      "R2": "S → B → F → T"
+    }
+  },
+  {
+    "id": "route-03-en",
+    "item_id": "route-03",
+    "language": "en",
+    "question": "Find a path from S to T of minimum total weight. All directed edges and their weights are listed below.\nS→A 21, S→B 2, S→C 22, A→D 18, A→E 20, A→F 10, B→D 21, B→E 4, B→F 7, C→D 18, C→E 12, C→F 21, D→T 16, E→T 5, F→T 11",
+    "topic": "route",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "S → B → E → T",
+      "R2": "S → B → F → T"
+    }
+  },
+  {
+    "id": "route-04-ru",
+    "item_id": "route-04",
+    "language": "ru",
+    "question": "Найдите путь из S в T с минимальной суммой весов. Ниже перечислены все направленные рёбра и их веса.\nS→A 2, S→B 24, S→C 2, A→D 4, A→E 17, A→F 24, B→D 17, B→E 11, B→F 21, C→D 5, C→E 12, C→F 24, D→T 7, E→T 19, F→T 2",
+    "topic": "route",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "S → A → D → T",
+      "R1": "S → C → D → T"
+    }
+  },
+  {
+    "id": "route-04-en",
+    "item_id": "route-04",
+    "language": "en",
+    "question": "Find a path from S to T of minimum total weight. All directed edges and their weights are listed below.\nS→A 2, S→B 24, S→C 2, A→D 4, A→E 17, A→F 24, B→D 17, B→E 11, B→F 21, C→D 5, C→E 12, C→F 24, D→T 7, E→T 19, F→T 2",
+    "topic": "route",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "S → A → D → T",
+      "R1": "S → C → D → T"
+    }
+  },
+  {
+    "id": "route-05-ru",
+    "item_id": "route-05",
+    "language": "ru",
+    "question": "Найдите путь из S в T с минимальной суммой весов. Ниже перечислены все направленные рёбра и их веса.\nS→A 13, S→B 17, S→C 11, A→D 7, A→E 18, A→F 2, B→D 18, B→E 6, B→F 10, C→D 17, C→E 5, C→F 13, D→T 18, E→T 24, F→T 7",
+    "topic": "route",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "S → A → F → T",
+      "R2": "S → C → F → T"
+    }
+  },
+  {
+    "id": "route-05-en",
+    "item_id": "route-05",
+    "language": "en",
+    "question": "Find a path from S to T of minimum total weight. All directed edges and their weights are listed below.\nS→A 13, S→B 17, S→C 11, A→D 7, A→E 18, A→F 2, B→D 18, B→E 6, B→F 10, C→D 17, C→E 5, C→F 13, D→T 18, E→T 24, F→T 7",
+    "topic": "route",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "S → A → F → T",
+      "R2": "S → C → F → T"
+    }
+  },
+  {
+    "id": "route-06-ru",
+    "item_id": "route-06",
+    "language": "ru",
+    "question": "Найдите путь из S в T с минимальной суммой весов. Ниже перечислены все направленные рёбра и их веса.\nS→A 23, S→B 21, S→C 9, A→D 2, A→E 12, A→F 22, B→D 7, B→E 19, B→F 4, C→D 10, C→E 5, C→F 16, D→T 2, E→T 20, F→T 20",
+    "topic": "route",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "S → C → D → T",
+      "R1": "S → A → D → T"
+    }
+  },
+  {
+    "id": "route-06-en",
+    "item_id": "route-06",
+    "language": "en",
+    "question": "Find a path from S to T of minimum total weight. All directed edges and their weights are listed below.\nS→A 23, S→B 21, S→C 9, A→D 2, A→E 12, A→F 22, B→D 7, B→E 19, B→F 4, C→D 10, C→E 5, C→F 16, D→T 2, E→T 20, F→T 20",
+    "topic": "route",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "S → C → D → T",
+      "R1": "S → A → D → T"
+    }
+  },
+  {
+    "id": "route-07-ru",
+    "item_id": "route-07",
+    "language": "ru",
+    "question": "Найдите путь из S в T с минимальной суммой весов. Ниже перечислены все направленные рёбра и их веса.\nS→A 14, S→B 8, S→C 5, A→D 5, A→E 14, A→F 8, B→D 5, B→E 8, B→F 7, C→D 6, C→E 2, C→F 20, D→T 10, E→T 21, F→T 7",
+    "topic": "route",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "S → C → D → T",
+      "R2": "S → B → F → T"
+    }
+  },
+  {
+    "id": "route-07-en",
+    "item_id": "route-07",
+    "language": "en",
+    "question": "Find a path from S to T of minimum total weight. All directed edges and their weights are listed below.\nS→A 14, S→B 8, S→C 5, A→D 5, A→E 14, A→F 8, B→D 5, B→E 8, B→F 7, C→D 6, C→E 2, C→F 20, D→T 10, E→T 21, F→T 7",
+    "topic": "route",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "S → C → D → T",
+      "R2": "S → B → F → T"
+    }
+  },
+  {
+    "id": "route-08-ru",
+    "item_id": "route-08",
+    "language": "ru",
+    "question": "Найдите путь из S в T с минимальной суммой весов. Ниже перечислены все направленные рёбра и их веса.\nS→A 11, S→B 19, S→C 21, A→D 19, A→E 5, A→F 24, B→D 2, B→E 20, B→F 19, C→D 18, C→E 9, C→F 12, D→T 12, E→T 21, F→T 5",
+    "topic": "route",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "S → B → D → T",
+      "R1": "S → A → E → T"
+    }
+  },
+  {
+    "id": "route-08-en",
+    "item_id": "route-08",
+    "language": "en",
+    "question": "Find a path from S to T of minimum total weight. All directed edges and their weights are listed below.\nS→A 11, S→B 19, S→C 21, A→D 19, A→E 5, A→F 24, B→D 2, B→E 20, B→F 19, C→D 18, C→E 9, C→F 12, D→T 12, E→T 21, F→T 5",
+    "topic": "route",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "S → B → D → T",
+      "R1": "S → A → E → T"
+    }
+  },
+  {
+    "id": "route-09-ru",
+    "item_id": "route-09",
+    "language": "ru",
+    "question": "Найдите путь из S в T с минимальной суммой весов. Ниже перечислены все направленные рёбра и их веса.\nS→A 7, S→B 21, S→C 4, A→D 22, A→E 2, A→F 13, B→D 6, B→E 5, B→F 2, C→D 6, C→E 11, C→F 2, D→T 20, E→T 13, F→T 11",
+    "topic": "route",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "S → C → F → T",
+      "R2": "S → A → E → T"
+    }
+  },
+  {
+    "id": "route-09-en",
+    "item_id": "route-09",
+    "language": "en",
+    "question": "Find a path from S to T of minimum total weight. All directed edges and their weights are listed below.\nS→A 7, S→B 21, S→C 4, A→D 22, A→E 2, A→F 13, B→D 6, B→E 5, B→F 2, C→D 6, C→E 11, C→F 2, D→T 20, E→T 13, F→T 11",
+    "topic": "route",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "S → C → F → T",
+      "R2": "S → A → E → T"
+    }
+  },
+  {
+    "id": "route-10-ru",
+    "item_id": "route-10",
+    "language": "ru",
+    "question": "Найдите путь из S в T с минимальной суммой весов. Ниже перечислены все направленные рёбра и их веса.\nS→A 13, S→B 9, S→C 16, A→D 6, A→E 10, A→F 22, B→D 22, B→E 13, B→F 16, C→D 12, C→E 11, C→F 8, D→T 14, E→T 15, F→T 10",
+    "topic": "route",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "S → A → D → T",
+      "R1": "S → C → F → T"
+    }
+  },
+  {
+    "id": "route-10-en",
+    "item_id": "route-10",
+    "language": "en",
+    "question": "Find a path from S to T of minimum total weight. All directed edges and their weights are listed below.\nS→A 13, S→B 9, S→C 16, A→D 6, A→E 10, A→F 22, B→D 22, B→E 13, B→F 16, C→D 12, C→E 11, C→F 8, D→T 14, E→T 15, F→T 10",
+    "topic": "route",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "S → A → D → T",
+      "R1": "S → C → F → T"
+    }
+  },
+  {
+    "id": "route-11-ru",
+    "item_id": "route-11",
+    "language": "ru",
+    "question": "Найдите путь из S в T с минимальной суммой весов. Ниже перечислены все направленные рёбра и их веса.\nS→A 11, S→B 18, S→C 22, A→D 5, A→E 14, A→F 16, B→D 24, B→E 5, B→F 13, C→D 8, C→E 21, C→F 22, D→T 11, E→T 2, F→T 4",
+    "topic": "route",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "S → B → E → T",
+      "R2": "S → A → D → T"
+    }
+  },
+  {
+    "id": "route-11-en",
+    "item_id": "route-11",
+    "language": "en",
+    "question": "Find a path from S to T of minimum total weight. All directed edges and their weights are listed below.\nS→A 11, S→B 18, S→C 22, A→D 5, A→E 14, A→F 16, B→D 24, B→E 5, B→F 13, C→D 8, C→E 21, C→F 22, D→T 11, E→T 2, F→T 4",
+    "topic": "route",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "S → B → E → T",
+      "R2": "S → A → D → T"
+    }
+  },
+  {
+    "id": "route-12-ru",
+    "item_id": "route-12",
+    "language": "ru",
+    "question": "Найдите путь из S в T с минимальной суммой весов. Ниже перечислены все направленные рёбра и их веса.\nS→A 24, S→B 9, S→C 5, A→D 15, A→E 2, A→F 10, B→D 11, B→E 8, B→F 20, C→D 18, C→E 12, C→F 3, D→T 21, E→T 12, F→T 2",
+    "topic": "route",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "S → C → F → T",
+      "R1": "S → B → E → T"
+    }
+  },
+  {
+    "id": "route-12-en",
+    "item_id": "route-12",
+    "language": "en",
+    "question": "Find a path from S to T of minimum total weight. All directed edges and their weights are listed below.\nS→A 24, S→B 9, S→C 5, A→D 15, A→E 2, A→F 10, B→D 11, B→E 8, B→F 20, C→D 18, C→E 12, C→F 3, D→T 21, E→T 12, F→T 2",
+    "topic": "route",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "S → C → F → T",
+      "R1": "S → B → E → T"
+    }
+  },
+  {
+    "id": "route-13-ru",
+    "item_id": "route-13",
+    "language": "ru",
+    "question": "Найдите путь из S в T с минимальной суммой весов. Ниже перечислены все направленные рёбра и их веса.\nS→A 23, S→B 19, S→C 19, A→D 14, A→E 4, A→F 14, B→D 23, B→E 16, B→F 17, C→D 10, C→E 21, C→F 24, D→T 19, E→T 22, F→T 16",
+    "topic": "route",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "S → C → D → T",
+      "R2": "S → A → E → T"
+    }
+  },
+  {
+    "id": "route-13-en",
+    "item_id": "route-13",
+    "language": "en",
+    "question": "Find a path from S to T of minimum total weight. All directed edges and their weights are listed below.\nS→A 23, S→B 19, S→C 19, A→D 14, A→E 4, A→F 14, B→D 23, B→E 16, B→F 17, C→D 10, C→E 21, C→F 24, D→T 19, E→T 22, F→T 16",
+    "topic": "route",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "S → C → D → T",
+      "R2": "S → A → E → T"
+    }
+  },
+  {
+    "id": "route-14-ru",
+    "item_id": "route-14",
+    "language": "ru",
+    "question": "Найдите путь из S в T с минимальной суммой весов. Ниже перечислены все направленные рёбра и их веса.\nS→A 14, S→B 21, S→C 24, A→D 15, A→E 5, A→F 7, B→D 24, B→E 22, B→F 19, C→D 4, C→E 2, C→F 7, D→T 6, E→T 23, F→T 2",
+    "topic": "route",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "S → A → F → T",
+      "R1": "S → C → F → T"
+    }
+  },
+  {
+    "id": "route-14-en",
+    "item_id": "route-14",
+    "language": "en",
+    "question": "Find a path from S to T of minimum total weight. All directed edges and their weights are listed below.\nS→A 14, S→B 21, S→C 24, A→D 15, A→E 5, A→F 7, B→D 24, B→E 22, B→F 19, C→D 4, C→E 2, C→F 7, D→T 6, E→T 23, F→T 2",
+    "topic": "route",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "S → A → F → T",
+      "R1": "S → C → F → T"
+    }
+  },
+  {
+    "id": "route-15-ru",
+    "item_id": "route-15",
+    "language": "ru",
+    "question": "Найдите путь из S в T с минимальной суммой весов. Ниже перечислены все направленные рёбра и их веса.\nS→A 4, S→B 18, S→C 8, A→D 7, A→E 19, A→F 4, B→D 13, B→E 6, B→F 8, C→D 21, C→E 6, C→F 24, D→T 4, E→T 13, F→T 5",
+    "topic": "route",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "S → A → F → T",
+      "R2": "S → A → D → T"
+    }
+  },
+  {
+    "id": "route-15-en",
+    "item_id": "route-15",
+    "language": "en",
+    "question": "Find a path from S to T of minimum total weight. All directed edges and their weights are listed below.\nS→A 4, S→B 18, S→C 8, A→D 7, A→E 19, A→F 4, B→D 13, B→E 6, B→F 8, C→D 21, C→E 6, C→F 24, D→T 4, E→T 13, F→T 5",
+    "topic": "route",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "S → A → F → T",
+      "R2": "S → A → D → T"
+    }
+  },
+  {
+    "id": "route-16-ru",
+    "item_id": "route-16",
+    "language": "ru",
+    "question": "Найдите путь из S в T с минимальной суммой весов. Ниже перечислены все направленные рёбра и их веса.\nS→A 12, S→B 23, S→C 9, A→D 10, A→E 6, A→F 23, B→D 19, B→E 12, B→F 18, C→D 21, C→E 6, C→F 9, D→T 19, E→T 16, F→T 22",
+    "topic": "route",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "S → C → E → T",
+      "R1": "S → A → E → T"
+    }
+  },
+  {
+    "id": "route-16-en",
+    "item_id": "route-16",
+    "language": "en",
+    "question": "Find a path from S to T of minimum total weight. All directed edges and their weights are listed below.\nS→A 12, S→B 23, S→C 9, A→D 10, A→E 6, A→F 23, B→D 19, B→E 12, B→F 18, C→D 21, C→E 6, C→F 9, D→T 19, E→T 16, F→T 22",
+    "topic": "route",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "S → C → E → T",
+      "R1": "S → A → E → T"
+    }
+  },
+  {
+    "id": "route-17-ru",
+    "item_id": "route-17",
+    "language": "ru",
+    "question": "Найдите путь из S в T с минимальной суммой весов. Ниже перечислены все направленные рёбра и их веса.\nS→A 19, S→B 12, S→C 20, A→D 24, A→E 7, A→F 3, B→D 14, B→E 6, B→F 17, C→D 20, C→E 21, C→F 22, D→T 20, E→T 6, F→T 3",
+    "topic": "route",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "S → B → E → T",
+      "R2": "S → A → F → T"
+    }
+  },
+  {
+    "id": "route-17-en",
+    "item_id": "route-17",
+    "language": "en",
+    "question": "Find a path from S to T of minimum total weight. All directed edges and their weights are listed below.\nS→A 19, S→B 12, S→C 20, A→D 24, A→E 7, A→F 3, B→D 14, B→E 6, B→F 17, C→D 20, C→E 21, C→F 22, D→T 20, E→T 6, F→T 3",
+    "topic": "route",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "S → B → E → T",
+      "R2": "S → A → F → T"
+    }
+  },
+  {
+    "id": "route-18-ru",
+    "item_id": "route-18",
+    "language": "ru",
+    "question": "Найдите путь из S в T с минимальной суммой весов. Ниже перечислены все направленные рёбра и их веса.\nS→A 24, S→B 19, S→C 11, A→D 23, A→E 23, A→F 5, B→D 5, B→E 23, B→F 2, C→D 13, C→E 15, C→F 19, D→T 20, E→T 22, F→T 6",
+    "topic": "route",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "S → B → F → T",
+      "R1": "S → A → F → T"
+    }
+  },
+  {
+    "id": "route-18-en",
+    "item_id": "route-18",
+    "language": "en",
+    "question": "Find a path from S to T of minimum total weight. All directed edges and their weights are listed below.\nS→A 24, S→B 19, S→C 11, A→D 23, A→E 23, A→F 5, B→D 5, B→E 23, B→F 2, C→D 13, C→E 15, C→F 19, D→T 20, E→T 22, F→T 6",
+    "topic": "route",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "S → B → F → T",
+      "R1": "S → A → F → T"
+    }
+  },
+  {
+    "id": "route-19-ru",
+    "item_id": "route-19",
+    "language": "ru",
+    "question": "Найдите путь из S в T с минимальной суммой весов. Ниже перечислены все направленные рёбра и их веса.\nS→A 5, S→B 18, S→C 24, A→D 18, A→E 14, A→F 20, B→D 12, B→E 21, B→F 8, C→D 13, C→E 22, C→F 23, D→T 24, E→T 2, F→T 16",
+    "topic": "route",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "S → A → E → T",
+      "R2": "S → A → F → T"
+    }
+  },
+  {
+    "id": "route-19-en",
+    "item_id": "route-19",
+    "language": "en",
+    "question": "Find a path from S to T of minimum total weight. All directed edges and their weights are listed below.\nS→A 5, S→B 18, S→C 24, A→D 18, A→E 14, A→F 20, B→D 12, B→E 21, B→F 8, C→D 13, C→E 22, C→F 23, D→T 24, E→T 2, F→T 16",
+    "topic": "route",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "S → A → E → T",
+      "R2": "S → A → F → T"
+    }
+  },
+  {
+    "id": "route-20-ru",
+    "item_id": "route-20",
+    "language": "ru",
+    "question": "Найдите путь из S в T с минимальной суммой весов. Ниже перечислены все направленные рёбра и их веса.\nS→A 20, S→B 15, S→C 4, A→D 11, A→E 8, A→F 23, B→D 15, B→E 9, B→F 16, C→D 23, C→E 24, C→F 19, D→T 14, E→T 23, F→T 15",
+    "topic": "route",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "S → C → F → T",
+      "R1": "S → C → D → T"
+    }
+  },
+  {
+    "id": "route-20-en",
+    "item_id": "route-20",
+    "language": "en",
+    "question": "Find a path from S to T of minimum total weight. All directed edges and their weights are listed below.\nS→A 20, S→B 15, S→C 4, A→D 11, A→E 8, A→F 23, B→D 15, B→E 9, B→F 16, C→D 23, C→E 24, C→F 19, D→T 14, E→T 23, F→T 15",
+    "topic": "route",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "S → C → F → T",
+      "R1": "S → C → D → T"
+    }
+  },
+  {
+    "id": "route-21-ru",
+    "item_id": "route-21",
+    "language": "ru",
+    "question": "Найдите путь из S в T с минимальной суммой весов. Ниже перечислены все направленные рёбра и их веса.\nS→A 21, S→B 23, S→C 15, A→D 17, A→E 21, A→F 18, B→D 22, B→E 11, B→F 8, C→D 12, C→E 20, C→F 7, D→T 13, E→T 17, F→T 19",
+    "topic": "route",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "S → C → D → T",
+      "R2": "S → C → F → T"
+    }
+  },
+  {
+    "id": "route-21-en",
+    "item_id": "route-21",
+    "language": "en",
+    "question": "Find a path from S to T of minimum total weight. All directed edges and their weights are listed below.\nS→A 21, S→B 23, S→C 15, A→D 17, A→E 21, A→F 18, B→D 22, B→E 11, B→F 8, C→D 12, C→E 20, C→F 7, D→T 13, E→T 17, F→T 19",
+    "topic": "route",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "S → C → D → T",
+      "R2": "S → C → F → T"
+    }
+  },
+  {
+    "id": "route-22-ru",
+    "item_id": "route-22",
+    "language": "ru",
+    "question": "Найдите путь из S в T с минимальной суммой весов. Ниже перечислены все направленные рёбра и их веса.\nS→A 14, S→B 20, S→C 6, A→D 19, A→E 7, A→F 23, B→D 9, B→E 18, B→F 3, C→D 21, C→E 17, C→F 17, D→T 16, E→T 4, F→T 14",
+    "topic": "route",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "S → A → E → T",
+      "R1": "S → C → E → T"
+    }
+  },
+  {
+    "id": "route-22-en",
+    "item_id": "route-22",
+    "language": "en",
+    "question": "Find a path from S to T of minimum total weight. All directed edges and their weights are listed below.\nS→A 14, S→B 20, S→C 6, A→D 19, A→E 7, A→F 23, B→D 9, B→E 18, B→F 3, C→D 21, C→E 17, C→F 17, D→T 16, E→T 4, F→T 14",
+    "topic": "route",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "S → A → E → T",
+      "R1": "S → C → E → T"
+    }
+  },
+  {
+    "id": "route-23-ru",
+    "item_id": "route-23",
+    "language": "ru",
+    "question": "Найдите путь из S в T с минимальной суммой весов. Ниже перечислены все направленные рёбра и их веса.\nS→A 21, S→B 19, S→C 14, A→D 2, A→E 12, A→F 14, B→D 14, B→E 13, B→F 11, C→D 11, C→E 24, C→F 18, D→T 15, E→T 11, F→T 22",
+    "topic": "route",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "S → A → D → T",
+      "R2": "S → C → D → T"
+    }
+  },
+  {
+    "id": "route-23-en",
+    "item_id": "route-23",
+    "language": "en",
+    "question": "Find a path from S to T of minimum total weight. All directed edges and their weights are listed below.\nS→A 21, S→B 19, S→C 14, A→D 2, A→E 12, A→F 14, B→D 14, B→E 13, B→F 11, C→D 11, C→E 24, C→F 18, D→T 15, E→T 11, F→T 22",
+    "topic": "route",
+    "correct_id": "R1",
+    "answers": {
+      "R1": "S → A → D → T",
+      "R2": "S → C → D → T"
+    }
+  },
+  {
+    "id": "route-24-ru",
+    "item_id": "route-24",
+    "language": "ru",
+    "question": "Найдите путь из S в T с минимальной суммой весов. Ниже перечислены все направленные рёбра и их веса.\nS→A 9, S→B 19, S→C 4, A→D 7, A→E 17, A→F 6, B→D 14, B→E 3, B→F 15, C→D 4, C→E 16, C→F 10, D→T 22, E→T 9, F→T 19",
+    "topic": "route",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "S → C → E → T",
+      "R1": "S → C → D → T"
+    }
+  },
+  {
+    "id": "route-24-en",
+    "item_id": "route-24",
+    "language": "en",
+    "question": "Find a path from S to T of minimum total weight. All directed edges and their weights are listed below.\nS→A 9, S→B 19, S→C 4, A→D 7, A→E 17, A→F 6, B→D 14, B→E 3, B→F 15, C→D 4, C→E 16, C→F 10, D→T 22, E→T 9, F→T 19",
+    "topic": "route",
+    "correct_id": "R2",
+    "answers": {
+      "R2": "S → C → E → T",
+      "R1": "S → C → D → T"
+    }
+  }
+]

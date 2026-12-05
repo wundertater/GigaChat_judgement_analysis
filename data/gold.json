@@ -1,0 +1,674 @@
+{
+  "portfolio-01": {
+    "best": "A, D, E",
+    "competing": "A, C, D",
+    "best_objective": 101,
+    "competing_objective": 100,
+    "feasible": 15
+  },
+  "portfolio-02": {
+    "best": "D, F, G",
+    "competing": "C, D, F",
+    "best_objective": 82,
+    "competing_objective": 80,
+    "feasible": 14
+  },
+  "portfolio-03": {
+    "best": "A, F, H",
+    "competing": "B, C, F",
+    "best_objective": 63,
+    "competing_objective": 45,
+    "feasible": 13
+  },
+  "portfolio-04": {
+    "best": "A, B, E",
+    "competing": "A, B, G",
+    "best_objective": 108,
+    "competing_objective": 96,
+    "feasible": 19
+  },
+  "portfolio-05": {
+    "best": "A, B, H",
+    "competing": "A, B, E",
+    "best_objective": 81,
+    "competing_objective": 74,
+    "feasible": 4
+  },
+  "portfolio-06": {
+    "best": "E, F, G",
+    "competing": "B, F, G",
+    "best_objective": 82,
+    "competing_objective": 79,
+    "feasible": 3
+  },
+  "portfolio-07": {
+    "best": "B, G, H",
+    "competing": "A, B, H",
+    "best_objective": 109,
+    "competing_objective": 105,
+    "feasible": 55
+  },
+  "portfolio-08": {
+    "best": "C, D, G",
+    "competing": "D, E, G",
+    "best_objective": 98,
+    "competing_objective": 97,
+    "feasible": 20
+  },
+  "portfolio-09": {
+    "best": "A, C, H",
+    "competing": "A, D, F",
+    "best_objective": 51,
+    "competing_objective": 50,
+    "feasible": 12
+  },
+  "portfolio-10": {
+    "best": "C, F, H",
+    "competing": "B, C, H",
+    "best_objective": 94,
+    "competing_objective": 80,
+    "feasible": 56
+  },
+  "portfolio-11": {
+    "best": "A, B, E",
+    "competing": "A, D, E",
+    "best_objective": 97,
+    "competing_objective": 80,
+    "feasible": 7
+  },
+  "portfolio-12": {
+    "best": "C, D, G",
+    "competing": "C, G, H",
+    "best_objective": 87,
+    "competing_objective": 83,
+    "feasible": 19
+  },
+  "portfolio-13": {
+    "best": "C, F, G",
+    "competing": "D, F, G",
+    "best_objective": 70,
+    "competing_objective": 63,
+    "feasible": 18
+  },
+  "portfolio-14": {
+    "best": "D, E, G",
+    "competing": "C, D, G",
+    "best_objective": 69,
+    "competing_objective": 68,
+    "feasible": 11
+  },
+  "portfolio-15": {
+    "best": "A, E, H",
+    "competing": "A, B, H",
+    "best_objective": 105,
+    "competing_objective": 102,
+    "feasible": 23
+  },
+  "portfolio-16": {
+    "best": "A, E, F",
+    "competing": "B, C, F",
+    "best_objective": 93,
+    "competing_objective": 92,
+    "feasible": 20
+  },
+  "portfolio-17": {
+    "best": "D, F, G",
+    "competing": "C, D, G",
+    "best_objective": 84,
+    "competing_objective": 65,
+    "feasible": 2
+  },
+  "portfolio-18": {
+    "best": "C, D, H",
+    "competing": "C, D, E",
+    "best_objective": 75,
+    "competing_objective": 57,
+    "feasible": 5
+  },
+  "portfolio-19": {
+    "best": "B, E, G",
+    "competing": "A, E, G",
+    "best_objective": 97,
+    "competing_objective": 94,
+    "feasible": 53
+  },
+  "portfolio-20": {
+    "best": "B, C, G",
+    "competing": "A, C, G",
+    "best_objective": 87,
+    "competing_objective": 85,
+    "feasible": 40
+  },
+  "portfolio-21": {
+    "best": "E, F, H",
+    "competing": "C, E, H",
+    "best_objective": 97,
+    "competing_objective": 96,
+    "feasible": 47
+  },
+  "portfolio-22": {
+    "best": "B, C, G",
+    "competing": "B, C, E",
+    "best_objective": 94,
+    "competing_objective": 91,
+    "feasible": 26
+  },
+  "portfolio-23": {
+    "best": "D, F, H",
+    "competing": "C, D, F",
+    "best_objective": 78,
+    "competing_objective": 74,
+    "feasible": 6
+  },
+  "portfolio-24": {
+    "best": "B, C, E",
+    "competing": "C, E, G",
+    "best_objective": 106,
+    "competing_objective": 83,
+    "feasible": 23
+  },
+  "schedule-01": {
+    "best": "B, C, E",
+    "competing": "B, E, G",
+    "best_objective": 69,
+    "competing_objective": 67,
+    "feasible": 7
+  },
+  "schedule-02": {
+    "best": "A, C, D",
+    "competing": "A, B, C",
+    "best_objective": 70,
+    "competing_objective": 68,
+    "feasible": 4
+  },
+  "schedule-03": {
+    "best": "B, C, F",
+    "competing": "B, E, F",
+    "best_objective": 88,
+    "competing_objective": 79,
+    "feasible": 16
+  },
+  "schedule-04": {
+    "best": "A, B, F",
+    "competing": "B, F, H",
+    "best_objective": 64,
+    "competing_objective": 61,
+    "feasible": 9
+  },
+  "schedule-05": {
+    "best": "E, G, H",
+    "competing": "B, E, H",
+    "best_objective": 91,
+    "competing_objective": 87,
+    "feasible": 16
+  },
+  "schedule-06": {
+    "best": "B, D, F",
+    "competing": "A, D, F",
+    "best_objective": 88,
+    "competing_objective": 80,
+    "feasible": 9
+  },
+  "schedule-07": {
+    "best": "E, G, H",
+    "competing": "B, E, G",
+    "best_objective": 89,
+    "competing_objective": 84,
+    "feasible": 9
+  },
+  "schedule-08": {
+    "best": "C, E, H",
+    "competing": "B, E, H",
+    "best_objective": 105,
+    "competing_objective": 99,
+    "feasible": 14
+  },
+  "schedule-09": {
+    "best": "A, B, H",
+    "competing": "B, F, H",
+    "best_objective": 114,
+    "competing_objective": 90,
+    "feasible": 14
+  },
+  "schedule-10": {
+    "best": "F, G, H",
+    "competing": "B, F, H",
+    "best_objective": 95,
+    "competing_objective": 89,
+    "feasible": 6
+  },
+  "schedule-11": {
+    "best": "C, F, H",
+    "competing": "C, D, F",
+    "best_objective": 96,
+    "competing_objective": 78,
+    "feasible": 5
+  },
+  "schedule-12": {
+    "best": "B, E, G",
+    "competing": "B, D, E",
+    "best_objective": 87,
+    "competing_objective": 83,
+    "feasible": 15
+  },
+  "schedule-13": {
+    "best": "A, E, G",
+    "competing": "A, F, G",
+    "best_objective": 85,
+    "competing_objective": 84,
+    "feasible": 24
+  },
+  "schedule-14": {
+    "best": "A, D, E",
+    "competing": "A, C, E",
+    "best_objective": 101,
+    "competing_objective": 100,
+    "feasible": 13
+  },
+  "schedule-15": {
+    "best": "E, G, H",
+    "competing": "D, E, G",
+    "best_objective": 89,
+    "competing_objective": 84,
+    "feasible": 11
+  },
+  "schedule-16": {
+    "best": "C, D, E",
+    "competing": "A, C, E",
+    "best_objective": 84,
+    "competing_objective": 83,
+    "feasible": 6
+  },
+  "schedule-17": {
+    "best": "B, C, E",
+    "competing": "B, E, F",
+    "best_objective": 104,
+    "competing_objective": 101,
+    "feasible": 16
+  },
+  "schedule-18": {
+    "best": "C, E, G",
+    "competing": "C, E, F",
+    "best_objective": 98,
+    "competing_objective": 93,
+    "feasible": 17
+  },
+  "schedule-19": {
+    "best": "B, F, H",
+    "competing": "B, C, D",
+    "best_objective": 96,
+    "competing_objective": 88,
+    "feasible": 12
+  },
+  "schedule-20": {
+    "best": "D, G, H",
+    "competing": "E, G, H",
+    "best_objective": 83,
+    "competing_objective": 80,
+    "feasible": 10
+  },
+  "schedule-21": {
+    "best": "C, E, G",
+    "competing": "C, D, E",
+    "best_objective": 89,
+    "competing_objective": 86,
+    "feasible": 18
+  },
+  "schedule-22": {
+    "best": "C, E, H",
+    "competing": "C, D, E",
+    "best_objective": 107,
+    "competing_objective": 105,
+    "feasible": 11
+  },
+  "schedule-23": {
+    "best": "B, C, D",
+    "competing": "A, C, D",
+    "best_objective": 81,
+    "competing_objective": 74,
+    "feasible": 6
+  },
+  "schedule-24": {
+    "best": "C, D, G",
+    "competing": "A, C, G",
+    "best_objective": 92,
+    "competing_objective": 90,
+    "feasible": 19
+  },
+  "assignment-01": {
+    "best": "A, B, C, D",
+    "competing": "B, A, C, D",
+    "best_objective": 27,
+    "competing_objective": 30,
+    "feasible": 24
+  },
+  "assignment-02": {
+    "best": "A, C, B, D",
+    "competing": "C, A, B, D",
+    "best_objective": 34,
+    "competing_objective": 37,
+    "feasible": 24
+  },
+  "assignment-03": {
+    "best": "D, C, B, A",
+    "competing": "C, A, B, D",
+    "best_objective": 27,
+    "competing_objective": 37,
+    "feasible": 24
+  },
+  "assignment-04": {
+    "best": "D, A, B, C",
+    "competing": "D, C, B, A",
+    "best_objective": 18,
+    "competing_objective": 27,
+    "feasible": 24
+  },
+  "assignment-05": {
+    "best": "C, B, A, D",
+    "competing": "B, C, A, D",
+    "best_objective": 16,
+    "competing_objective": 22,
+    "feasible": 24
+  },
+  "assignment-06": {
+    "best": "A, D, B, C",
+    "competing": "D, C, A, B",
+    "best_objective": 25,
+    "competing_objective": 29,
+    "feasible": 24
+  },
+  "assignment-07": {
+    "best": "B, D, C, A",
+    "competing": "B, C, D, A",
+    "best_objective": 25,
+    "competing_objective": 28,
+    "feasible": 24
+  },
+  "assignment-08": {
+    "best": "A, C, B, D",
+    "competing": "C, D, A, B",
+    "best_objective": 22,
+    "competing_objective": 23,
+    "feasible": 24
+  },
+  "assignment-09": {
+    "best": "C, D, A, B",
+    "competing": "B, D, A, C",
+    "best_objective": 28,
+    "competing_objective": 38,
+    "feasible": 24
+  },
+  "assignment-10": {
+    "best": "A, C, D, B",
+    "competing": "A, B, D, C",
+    "best_objective": 18,
+    "competing_objective": 20,
+    "feasible": 24
+  },
+  "assignment-11": {
+    "best": "D, A, C, B",
+    "competing": "D, B, C, A",
+    "best_objective": 25,
+    "competing_objective": 26,
+    "feasible": 24
+  },
+  "assignment-12": {
+    "best": "B, D, A, C",
+    "competing": "B, A, D, C",
+    "best_objective": 36,
+    "competing_objective": 37,
+    "feasible": 24
+  },
+  "assignment-13": {
+    "best": "C, D, B, A",
+    "competing": "C, A, B, D",
+    "best_objective": 34,
+    "competing_objective": 38,
+    "feasible": 24
+  },
+  "assignment-14": {
+    "best": "D, B, C, A",
+    "competing": "A, B, D, C",
+    "best_objective": 33,
+    "competing_objective": 35,
+    "feasible": 24
+  },
+  "assignment-15": {
+    "best": "D, B, C, A",
+    "competing": "D, B, A, C",
+    "best_objective": 20,
+    "competing_objective": 38,
+    "feasible": 24
+  },
+  "assignment-16": {
+    "best": "C, D, A, B",
+    "competing": "C, A, D, B",
+    "best_objective": 25,
+    "competing_objective": 29,
+    "feasible": 24
+  },
+  "assignment-17": {
+    "best": "C, A, B, D",
+    "competing": "C, B, A, D",
+    "best_objective": 22,
+    "competing_objective": 23,
+    "feasible": 24
+  },
+  "assignment-18": {
+    "best": "B, A, D, C",
+    "competing": "A, B, D, C",
+    "best_objective": 19,
+    "competing_objective": 30,
+    "feasible": 24
+  },
+  "assignment-19": {
+    "best": "D, C, A, B",
+    "competing": "B, C, A, D",
+    "best_objective": 21,
+    "competing_objective": 26,
+    "feasible": 24
+  },
+  "assignment-20": {
+    "best": "D, C, A, B",
+    "competing": "A, C, D, B",
+    "best_objective": 32,
+    "competing_objective": 39,
+    "feasible": 24
+  },
+  "assignment-21": {
+    "best": "D, C, A, B",
+    "competing": "D, C, B, A",
+    "best_objective": 28,
+    "competing_objective": 33,
+    "feasible": 24
+  },
+  "assignment-22": {
+    "best": "C, A, D, B",
+    "competing": "D, C, A, B",
+    "best_objective": 31,
+    "competing_objective": 34,
+    "feasible": 24
+  },
+  "assignment-23": {
+    "best": "A, D, B, C",
+    "competing": "B, D, A, C",
+    "best_objective": 20,
+    "competing_objective": 31,
+    "feasible": 24
+  },
+  "assignment-24": {
+    "best": "C, D, B, A",
+    "competing": "C, A, B, D",
+    "best_objective": 19,
+    "competing_objective": 24,
+    "feasible": 24
+  },
+  "route-01": {
+    "best": "S → C → F → T",
+    "competing": "S → C → D → T",
+    "best_objective": 17,
+    "competing_objective": 19,
+    "feasible": 9
+  },
+  "route-02": {
+    "best": "S → C → F → T",
+    "competing": "S → C → D → T",
+    "best_objective": 31,
+    "competing_objective": 34,
+    "feasible": 9
+  },
+  "route-03": {
+    "best": "S → B → E → T",
+    "competing": "S → B → F → T",
+    "best_objective": 11,
+    "competing_objective": 20,
+    "feasible": 9
+  },
+  "route-04": {
+    "best": "S → A → D → T",
+    "competing": "S → C → D → T",
+    "best_objective": 13,
+    "competing_objective": 14,
+    "feasible": 9
+  },
+  "route-05": {
+    "best": "S → A → F → T",
+    "competing": "S → C → F → T",
+    "best_objective": 22,
+    "competing_objective": 31,
+    "feasible": 9
+  },
+  "route-06": {
+    "best": "S → C → D → T",
+    "competing": "S → A → D → T",
+    "best_objective": 21,
+    "competing_objective": 27,
+    "feasible": 9
+  },
+  "route-07": {
+    "best": "S → C → D → T",
+    "competing": "S → B → F → T",
+    "best_objective": 21,
+    "competing_objective": 22,
+    "feasible": 9
+  },
+  "route-08": {
+    "best": "S → B → D → T",
+    "competing": "S → A → E → T",
+    "best_objective": 33,
+    "competing_objective": 37,
+    "feasible": 9
+  },
+  "route-09": {
+    "best": "S → C → F → T",
+    "competing": "S → A → E → T",
+    "best_objective": 17,
+    "competing_objective": 22,
+    "feasible": 9
+  },
+  "route-10": {
+    "best": "S → A → D → T",
+    "competing": "S → C → F → T",
+    "best_objective": 33,
+    "competing_objective": 34,
+    "feasible": 9
+  },
+  "route-11": {
+    "best": "S → B → E → T",
+    "competing": "S → A → D → T",
+    "best_objective": 25,
+    "competing_objective": 27,
+    "feasible": 9
+  },
+  "route-12": {
+    "best": "S → C → F → T",
+    "competing": "S → B → E → T",
+    "best_objective": 10,
+    "competing_objective": 29,
+    "feasible": 9
+  },
+  "route-13": {
+    "best": "S → C → D → T",
+    "competing": "S → A → E → T",
+    "best_objective": 48,
+    "competing_objective": 49,
+    "feasible": 9
+  },
+  "route-14": {
+    "best": "S → A → F → T",
+    "competing": "S → C → F → T",
+    "best_objective": 23,
+    "competing_objective": 33,
+    "feasible": 9
+  },
+  "route-15": {
+    "best": "S → A → F → T",
+    "competing": "S → A → D → T",
+    "best_objective": 13,
+    "competing_objective": 15,
+    "feasible": 9
+  },
+  "route-16": {
+    "best": "S → C → E → T",
+    "competing": "S → A → E → T",
+    "best_objective": 31,
+    "competing_objective": 34,
+    "feasible": 9
+  },
+  "route-17": {
+    "best": "S → B → E → T",
+    "competing": "S → A → F → T",
+    "best_objective": 24,
+    "competing_objective": 25,
+    "feasible": 9
+  },
+  "route-18": {
+    "best": "S → B → F → T",
+    "competing": "S → A → F → T",
+    "best_objective": 27,
+    "competing_objective": 35,
+    "feasible": 9
+  },
+  "route-19": {
+    "best": "S → A → E → T",
+    "competing": "S → A → F → T",
+    "best_objective": 21,
+    "competing_objective": 41,
+    "feasible": 9
+  },
+  "route-20": {
+    "best": "S → C → F → T",
+    "competing": "S → C → D → T",
+    "best_objective": 38,
+    "competing_objective": 41,
+    "feasible": 9
+  },
+  "route-21": {
+    "best": "S → C → D → T",
+    "competing": "S → C → F → T",
+    "best_objective": 40,
+    "competing_objective": 41,
+    "feasible": 9
+  },
+  "route-22": {
+    "best": "S → A → E → T",
+    "competing": "S → C → E → T",
+    "best_objective": 25,
+    "competing_objective": 27,
+    "feasible": 9
+  },
+  "route-23": {
+    "best": "S → A → D → T",
+    "competing": "S → C → D → T",
+    "best_objective": 38,
+    "competing_objective": 40,
+    "feasible": 9
+  },
+  "route-24": {
+    "best": "S → C → E → T",
+    "competing": "S → C → D → T",
+    "best_objective": 29,
+    "competing_objective": 30,
+    "feasible": 9
+  }
+}
